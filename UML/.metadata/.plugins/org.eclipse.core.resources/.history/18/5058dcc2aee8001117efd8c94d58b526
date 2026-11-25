@@ -1,0 +1,578 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:description="http://www.eclipse.org/sirius/description/1.1.0" xmlns:description_1="http://www.eclipse.org/sirius/diagram/description/1.1.0" xmlns:diagram="http://www.eclipse.org/sirius/diagram/1.1.0" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:notation="http://www.eclipse.org/gmf/runtime/1.0.2/notation" xmlns:style="http://www.eclipse.org/sirius/diagram/description/style/1.1.0" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmlns:viewpoint="http://www.eclipse.org/sirius/1.1.0" xsi:schemaLocation="http://www.eclipse.org/sirius/description/1.1.0 http://www.eclipse.org/sirius/1.1.0#//description http://www.eclipse.org/sirius/diagram/description/1.1.0 http://www.eclipse.org/sirius/diagram/1.1.0#//description http://www.eclipse.org/sirius/diagram/description/style/1.1.0 http://www.eclipse.org/sirius/diagram/1.1.0#//description/style">
+  <viewpoint:DAnalysis uid="_lU41gOijEfGNfcIvUHsISw" selectedViews="_ldTKoOijEfGNfcIvUHsISw _lgwHQOijEfGNfcIvUHsISw _lg208OijEfGNfcIvUHsISw _lg5RMOijEfGNfcIvUHsISw _lg-JsOijEfGNfcIvUHsISw _lhDpQOijEfGNfcIvUHsISw" version="14.1.0.201810161215">
+    <semanticResources>model.uml</semanticResources>
+    <ownedViews xmi:type="viewpoint:DView" uid="_ldTKoOijEfGNfcIvUHsISw">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.obeonetwork.dsl.uml2.core.design/description/uml2core.odesign#//@ownedViewpoints[name='Reused']"/>
+    </ownedViews>
+    <ownedViews xmi:type="viewpoint:DView" uid="_lgwHQOijEfGNfcIvUHsISw">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Reused']"/>
+    </ownedViews>
+    <ownedViews xmi:type="viewpoint:DView" uid="_lg208OijEfGNfcIvUHsISw">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Capture']"/>
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="__tRegOijEfGNfcIvUHsISw" name="ECU_use_case" repPath="#__sOVoOijEfGNfcIvUHsISw">
+        <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Capture']/@ownedRepresentations[name='Use%20Case%20Diagram']"/>
+        <target xmi:type="uml:Model" href="model.uml#_lfPEUOijEfGNfcIvUHsISw"/>
+      </ownedRepresentationDescriptors>
+    </ownedViews>
+    <ownedViews xmi:type="viewpoint:DView" uid="_lg5RMOijEfGNfcIvUHsISw">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']"/>
+    </ownedViews>
+    <ownedViews xmi:type="viewpoint:DView" uid="_lg-JsOijEfGNfcIvUHsISw">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Review']"/>
+    </ownedViews>
+    <ownedViews xmi:type="viewpoint:DView" uid="_lhDpQOijEfGNfcIvUHsISw">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Extend']"/>
+    </ownedViews>
+  </viewpoint:DAnalysis>
+  <diagram:DSemanticDiagram uid="__sOVoOijEfGNfcIvUHsISw" name="ECU_use_case">
+    <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="__tLX4OijEfGNfcIvUHsISw" source="DANNOTATION_CUSTOMIZATION_KEY">
+      <data xmi:type="diagram:ComputedStyleDescriptionRegistry" uid="__tObMOijEfGNfcIvUHsISw"/>
+    </ownedAnnotationEntries>
+    <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="__tlAgOijEfGNfcIvUHsISw" source="GMF_DIAGRAMS">
+      <data xmi:type="notation:Diagram" xmi:id="__tlAgeijEfGNfcIvUHsISw" type="Sirius" element="__sOVoOijEfGNfcIvUHsISw" measurementUnit="Pixel">
+        <children xmi:type="notation:Node" xmi:id="_-5QLIOikEfGNfcIvUHsISw" type="2002" element="_-48pIeikEfGNfcIvUHsISw">
+          <children xmi:type="notation:Node" xmi:id="_-5QLI-ikEfGNfcIvUHsISw" type="5006"/>
+          <children xmi:type="notation:Node" xmi:id="_-5SnYOikEfGNfcIvUHsISw" type="7001">
+            <children xmi:type="notation:Node" xmi:id="_BUyZcOilEfGNfcIvUHsISw" type="3007" element="_BhM6QOikEfGNfcIvUHsISw">
+              <children xmi:type="notation:Node" xmi:id="_BUzAgOilEfGNfcIvUHsISw" type="5003">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_BUzAgeilEfGNfcIvUHsISw" y="5"/>
+              </children>
+              <children xmi:type="notation:Node" xmi:id="_BU01sOilEfGNfcIvUHsISw" type="3005" element="_BhM6QeikEfGNfcIvUHsISw">
+                <styles xmi:type="notation:ShapeStyle" xmi:id="_BU01seilEfGNfcIvUHsISw" fontName="Segoe UI"/>
+                <layoutConstraint xmi:type="notation:Bounds" xmi:id="_BU01suilEfGNfcIvUHsISw"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_BUyZceilEfGNfcIvUHsISw" fontColor="7490599" fontName="Segoe UI"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_BUyZcuilEfGNfcIvUHsISw" x="30" y="29" width="160" height="67"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_2-ih4OilEfGNfcIvUHsISw" type="3007" element="_2-amEOilEfGNfcIvUHsISw">
+              <children xmi:type="notation:Node" xmi:id="_2-jwAOilEfGNfcIvUHsISw" type="5003">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_2-jwAeilEfGNfcIvUHsISw" y="5"/>
+              </children>
+              <children xmi:type="notation:Node" xmi:id="_2-sS4OilEfGNfcIvUHsISw" type="3005" element="_2-amEeilEfGNfcIvUHsISw">
+                <styles xmi:type="notation:ShapeStyle" xmi:id="_2-sS4eilEfGNfcIvUHsISw" fontName="Segoe UI"/>
+                <layoutConstraint xmi:type="notation:Bounds" xmi:id="_2-sS4uilEfGNfcIvUHsISw"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_2-ih4eilEfGNfcIvUHsISw" fontColor="7490599" fontName="Segoe UI"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_2-ih4uilEfGNfcIvUHsISw" x="234" y="137" width="152" height="68"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_LDWUAOimEfGNfcIvUHsISw" type="3007" element="_LDRbgOimEfGNfcIvUHsISw">
+              <children xmi:type="notation:Node" xmi:id="_LDWUA-imEfGNfcIvUHsISw" type="5003">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_LDWUBOimEfGNfcIvUHsISw" y="5"/>
+              </children>
+              <children xmi:type="notation:Node" xmi:id="_LDXiIOimEfGNfcIvUHsISw" type="3005" element="_LDRbgeimEfGNfcIvUHsISw">
+                <styles xmi:type="notation:ShapeStyle" xmi:id="_LDXiIeimEfGNfcIvUHsISw" fontName="Segoe UI"/>
+                <layoutConstraint xmi:type="notation:Bounds" xmi:id="_LDXiIuimEfGNfcIvUHsISw"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_LDWUAeimEfGNfcIvUHsISw" fontColor="7490599" fontName="Segoe UI"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_LDWUAuimEfGNfcIvUHsISw" x="369" y="215" width="146" height="67"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_OC4nQOimEfGNfcIvUHsISw" type="3007" element="_OCygoeimEfGNfcIvUHsISw">
+              <children xmi:type="notation:Node" xmi:id="_OC51YOimEfGNfcIvUHsISw" type="5003">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_OC51YeimEfGNfcIvUHsISw" y="5"/>
+              </children>
+              <children xmi:type="notation:Node" xmi:id="_OC8RoOimEfGNfcIvUHsISw" type="3005" element="_OCygouimEfGNfcIvUHsISw">
+                <styles xmi:type="notation:ShapeStyle" xmi:id="_OC8RoeimEfGNfcIvUHsISw" fontName="Segoe UI"/>
+                <layoutConstraint xmi:type="notation:Bounds" xmi:id="_OC8RouimEfGNfcIvUHsISw"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_OC4nQeimEfGNfcIvUHsISw" fontColor="7490599" fontName="Segoe UI"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_OC4nQuimEfGNfcIvUHsISw" x="358" y="293" width="157" height="67"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_QTG9cOimEfGNfcIvUHsISw" type="3007" element="_QS8lYOimEfGNfcIvUHsISw">
+              <children xmi:type="notation:Node" xmi:id="_QTILkOimEfGNfcIvUHsISw" type="5003">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_QTILkeimEfGNfcIvUHsISw" y="5"/>
+              </children>
+              <children xmi:type="notation:Node" xmi:id="_QTSjoOimEfGNfcIvUHsISw" type="3005" element="_QS8lYeimEfGNfcIvUHsISw">
+                <styles xmi:type="notation:ShapeStyle" xmi:id="_QTSjoeimEfGNfcIvUHsISw" fontName="Segoe UI"/>
+                <layoutConstraint xmi:type="notation:Bounds" xmi:id="_QTSjouimEfGNfcIvUHsISw"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_QTG9ceimEfGNfcIvUHsISw" fontColor="7490599" fontName="Segoe UI"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_QTG9cuimEfGNfcIvUHsISw" x="358" y="449" width="157" height="61"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_hcpb0OinEfGNfcIvUHsISw" type="3007" element="_hcg48einEfGNfcIvUHsISw">
+              <children xmi:type="notation:Node" xmi:id="_hcpb0-inEfGNfcIvUHsISw" type="5003">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_hcpb1OinEfGNfcIvUHsISw" y="5"/>
+              </children>
+              <children xmi:type="notation:Node" xmi:id="_hcpb1einEfGNfcIvUHsISw" type="3005" element="_hcg48uinEfGNfcIvUHsISw">
+                <styles xmi:type="notation:ShapeStyle" xmi:id="_hcpb1uinEfGNfcIvUHsISw" fontName="Segoe UI"/>
+                <layoutConstraint xmi:type="notation:Bounds" xmi:id="_hcpb1-inEfGNfcIvUHsISw"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_hcpb0einEfGNfcIvUHsISw" fontColor="7490599" fontName="Segoe UI"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_hcpb0uinEfGNfcIvUHsISw" x="93" y="227" width="118" height="67"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_U6uhcOipEfGNfcIvUHsISw" type="3007" element="_U6eCweipEfGNfcIvUHsISw">
+              <children xmi:type="notation:Node" xmi:id="_U6uhc-ipEfGNfcIvUHsISw" type="5003">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_U6uhdOipEfGNfcIvUHsISw" y="5"/>
+              </children>
+              <children xmi:type="notation:Node" xmi:id="_U6w9sOipEfGNfcIvUHsISw" type="3005" element="_U6eCwuipEfGNfcIvUHsISw">
+                <styles xmi:type="notation:ShapeStyle" xmi:id="_U6w9seipEfGNfcIvUHsISw" fontName="Segoe UI"/>
+                <layoutConstraint xmi:type="notation:Bounds" xmi:id="_U6w9suipEfGNfcIvUHsISw"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_U6uhceipEfGNfcIvUHsISw" fontColor="7490599" fontName="Segoe UI"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_U6uhcuipEfGNfcIvUHsISw" x="76" y="335" width="151" height="67"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_aCpoT-iqEfGNfcIvUHsISw" type="3007" element="_aCoZ8eiqEfGNfcIvUHsISw">
+              <children xmi:type="notation:Node" xmi:id="_aCpoUuiqEfGNfcIvUHsISw" type="5003">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_aCpoU-iqEfGNfcIvUHsISw" y="5"/>
+              </children>
+              <children xmi:type="notation:Node" xmi:id="_aCpoVOiqEfGNfcIvUHsISw" type="3005" element="_aCoZ8uiqEfGNfcIvUHsISw">
+                <styles xmi:type="notation:ShapeStyle" xmi:id="_aCpoVeiqEfGNfcIvUHsISw" fontName="Segoe UI"/>
+                <layoutConstraint xmi:type="notation:Bounds" xmi:id="_aCpoVuiqEfGNfcIvUHsISw"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_aCpoUOiqEfGNfcIvUHsISw" fontColor="7490599" fontName="Segoe UI"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_aCpoUeiqEfGNfcIvUHsISw" x="80" y="437" width="143" height="61"/>
+            </children>
+            <styles xmi:type="notation:SortingStyle" xmi:id="_-5SnYeikEfGNfcIvUHsISw"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_-5SnYuikEfGNfcIvUHsISw"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_-5QLIeikEfGNfcIvUHsISw" fontName="Segoe UI" fontHeight="8" bold="true"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_-5QLIuikEfGNfcIvUHsISw" x="198" y="30" width="603" height="645"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_u3woAOilEfGNfcIvUHsISw" type="2001" element="_u3lB0-ilEfGNfcIvUHsISw">
+          <children xmi:type="notation:Node" xmi:id="_u3woA-ilEfGNfcIvUHsISw" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_u3woBOilEfGNfcIvUHsISw" x="67" y="16"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_u4BtwOilEfGNfcIvUHsISw" type="3005" element="_u3lB1OilEfGNfcIvUHsISw">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_u4BtweilEfGNfcIvUHsISw" fontName="Segoe UI"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_u4BtwuilEfGNfcIvUHsISw"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_u3woAeilEfGNfcIvUHsISw" fontColor="7490599" fontName="Segoe UI"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_u3woAuilEfGNfcIvUHsISw" x="840" y="132" width="66" height="115"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_xN4x4OilEfGNfcIvUHsISw" type="2001" element="_xNuZ0eilEfGNfcIvUHsISw">
+          <children xmi:type="notation:Node" xmi:id="_xN4x4-ilEfGNfcIvUHsISw" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_xN4x5OilEfGNfcIvUHsISw" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_xN4x5eilEfGNfcIvUHsISw" type="3003" element="_xN0gcOilEfGNfcIvUHsISw">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_xN4x5uilEfGNfcIvUHsISw" fontName="Segoe UI"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_xN4x5-ilEfGNfcIvUHsISw"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_xN4x4eilEfGNfcIvUHsISw" fontColor="7490599" fontName="Segoe UI"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_xN4x4uilEfGNfcIvUHsISw" x="42" y="162" width="109" height="85"/>
+        </children>
+        <styles xmi:type="notation:DiagramStyle" xmi:id="__tlAguijEfGNfcIvUHsISw"/>
+        <edges xmi:type="notation:Edge" xmi:id="_za1KneilEfGNfcIvUHsISw" type="4001" element="_zavrA-ilEfGNfcIvUHsISw" source="_BUyZcOilEfGNfcIvUHsISw" target="_xN4x4OilEfGNfcIvUHsISw">
+          <children xmi:type="notation:Node" xmi:id="_za1KoeilEfGNfcIvUHsISw" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_za1KouilEfGNfcIvUHsISw" x="2" y="-5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_za1Ko-ilEfGNfcIvUHsISw" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_za1KpOilEfGNfcIvUHsISw" y="11"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_za1KpeilEfGNfcIvUHsISw" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_za1KpuilEfGNfcIvUHsISw" x="2" y="13"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_za1KnuilEfGNfcIvUHsISw"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_za1Kn-ilEfGNfcIvUHsISw" fontName="Segoe UI" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_za1KoOilEfGNfcIvUHsISw" points="[-71, 34, 147, -71]$[-163, 78, 55, -27]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_za3m0OilEfGNfcIvUHsISw" id="(0.5,0.5)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_za3m0eilEfGNfcIvUHsISw" id="(0.5,0.5)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_6elhMOilEfGNfcIvUHsISw" type="4001" element="_6eh21OilEfGNfcIvUHsISw" source="_2-ih4OilEfGNfcIvUHsISw" target="_u3woAOilEfGNfcIvUHsISw">
+          <children xmi:type="notation:Node" xmi:id="_6elhNOilEfGNfcIvUHsISw" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_6elhNeilEfGNfcIvUHsISw" x="-5" y="-16"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_6elhNuilEfGNfcIvUHsISw" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_6elhN-ilEfGNfcIvUHsISw" x="-1" y="8"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_6elhOOilEfGNfcIvUHsISw" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_6elhOeilEfGNfcIvUHsISw" x="-5" y="9"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_6elhMeilEfGNfcIvUHsISw"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_6elhMuilEfGNfcIvUHsISw" fontName="Segoe UI" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_6elhM-ilEfGNfcIvUHsISw" points="[70, -3, -283, 10]$[320, -12, -33, 1]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_6elhOuilEfGNfcIvUHsISw" id="(0.5394736842105263,0.41911764705882354)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_6elhO-ilEfGNfcIvUHsISw" id="(0.5,0.5)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_VuN7YuimEfGNfcIvUHsISw" type="4001" element="_VuMtKOimEfGNfcIvUHsISw" source="_u3woAOilEfGNfcIvUHsISw" target="_LDWUAOimEfGNfcIvUHsISw">
+          <children xmi:type="notation:Node" xmi:id="_VuN7ZuimEfGNfcIvUHsISw" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_VuN7Z-imEfGNfcIvUHsISw" x="4" y="-7"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_VuN7aOimEfGNfcIvUHsISw" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_VuN7aeimEfGNfcIvUHsISw" x="-4" y="12"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_VuN7auimEfGNfcIvUHsISw" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_VuN7a-imEfGNfcIvUHsISw" x="-3" y="11"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_VuN7Y-imEfGNfcIvUHsISw"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_VuN7ZOimEfGNfcIvUHsISw" fontName="Segoe UI" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_VuN7ZeimEfGNfcIvUHsISw" points="[-33, 13, 194, -83]$[-154, 65, 73, -31]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_VuN7bOimEfGNfcIvUHsISw" id="(0.5,0.5)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_VuN7beimEfGNfcIvUHsISw" id="(0.5,0.5)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_WKZhBOimEfGNfcIvUHsISw" type="4001" element="_WKV2oOimEfGNfcIvUHsISw" source="_u3woAOilEfGNfcIvUHsISw" target="_OC4nQOimEfGNfcIvUHsISw">
+          <children xmi:type="notation:Node" xmi:id="_WKZhCOimEfGNfcIvUHsISw" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_WKZhCeimEfGNfcIvUHsISw" x="5" y="-8"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_WKZhCuimEfGNfcIvUHsISw" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_WKZhC-imEfGNfcIvUHsISw" x="-2" y="11"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_WKZhDOimEfGNfcIvUHsISw" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_WKZhDeimEfGNfcIvUHsISw" x="-3" y="11"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_WKZhBeimEfGNfcIvUHsISw"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_WKZhBuimEfGNfcIvUHsISw" fontName="Segoe UI" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_WKZhB-imEfGNfcIvUHsISw" points="[-33, 24, 200, -150]$[-189, 141, 44, -33]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_WKZhDuimEfGNfcIvUHsISw" id="(0.5,0.5)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_WKZhD-imEfGNfcIvUHsISw" id="(0.5,0.5)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_Wz5J4OimEfGNfcIvUHsISw" type="4001" element="_WzvY9OimEfGNfcIvUHsISw" source="_u3woAOilEfGNfcIvUHsISw" target="_QTG9cOimEfGNfcIvUHsISw">
+          <children xmi:type="notation:Node" xmi:id="_Wz5J5OimEfGNfcIvUHsISw" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Wz5J5eimEfGNfcIvUHsISw" x="6" y="-5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_Wz5J5uimEfGNfcIvUHsISw" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Wz5J5-imEfGNfcIvUHsISw" x="-6" y="14"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_Wz5J6OimEfGNfcIvUHsISw" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Wz5J6eimEfGNfcIvUHsISw" x="-9" y="14"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_Wz5J4eimEfGNfcIvUHsISw"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_Wz5J4uimEfGNfcIvUHsISw" fontName="Segoe UI" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_Wz5J4-imEfGNfcIvUHsISw" points="[-33, 45, 200, -279]$[-214, 297, 19, -27]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Wz5J6uimEfGNfcIvUHsISw" id="(0.5,0.5)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Wz5J6-imEfGNfcIvUHsISw" id="(0.5,0.45081967213114754)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_mTyJ5OinEfGNfcIvUHsISw" type="4001" element="_mTnx7-inEfGNfcIvUHsISw" source="_hcpb0OinEfGNfcIvUHsISw" target="_xN4x4OilEfGNfcIvUHsISw">
+          <children xmi:type="notation:Node" xmi:id="_mTyJ6OinEfGNfcIvUHsISw" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_mTyJ6einEfGNfcIvUHsISw" x="14" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_mTyJ6uinEfGNfcIvUHsISw" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_mTyJ6-inEfGNfcIvUHsISw" x="4" y="9"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_mTyJ7OinEfGNfcIvUHsISw" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_mTyJ7einEfGNfcIvUHsISw" x="-1" y="8"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_mTyJ5einEfGNfcIvUHsISw"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_mTyJ5uinEfGNfcIvUHsISw" fontName="Segoe UI" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_mTyJ5-inEfGNfcIvUHsISw" points="[-81, -27, 201, 66]$[-227, -75, 55, 18]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_mTyJ7uinEfGNfcIvUHsISw" id="(0.690677966101695,0.5)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_mTyJ7-inEfGNfcIvUHsISw" id="(0.5,0.5)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_eNQcwOipEfGNfcIvUHsISw" type="4001" element="_eNMLVOipEfGNfcIvUHsISw" source="_U6uhcOipEfGNfcIvUHsISw" target="_xN4x4OilEfGNfcIvUHsISw">
+          <children xmi:type="notation:Node" xmi:id="_eNQcxOipEfGNfcIvUHsISw" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_eNQcxeipEfGNfcIvUHsISw" x="13" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_eNQcxuipEfGNfcIvUHsISw" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_eNQcx-ipEfGNfcIvUHsISw" x="3" y="9"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_eNQcyOipEfGNfcIvUHsISw" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_eNQcyeipEfGNfcIvUHsISw" y="11"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_eNQcweipEfGNfcIvUHsISw"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_eNQcwuipEfGNfcIvUHsISw" fontName="Segoe UI" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_eNQcw-ipEfGNfcIvUHsISw" points="[-43, -33, 216, 168]$[-204, -159, 55, 42]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_eNQcyuipEfGNfcIvUHsISw" id="(0.5,0.5)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_eNQcy-ipEfGNfcIvUHsISw" id="(0.5,0.5)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_ApdyROiqEfGNfcIvUHsISw" type="4001" element="_ApY5weiqEfGNfcIvUHsISw" source="_hcpb0OinEfGNfcIvUHsISw" target="_OC4nQOimEfGNfcIvUHsISw">
+          <children xmi:type="notation:Node" xmi:id="_ApdySOiqEfGNfcIvUHsISw" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ApdySeiqEfGNfcIvUHsISw" x="-5" y="-9"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_ApdySuiqEfGNfcIvUHsISw" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ApdyS-iqEfGNfcIvUHsISw" x="4" y="8"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_ApdyTOiqEfGNfcIvUHsISw" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ApdyTeiqEfGNfcIvUHsISw" x="3" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_ApdyReiqEfGNfcIvUHsISw"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_ApdyRuiqEfGNfcIvUHsISw" fontName="Segoe UI" fontHeight="10"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_ApdyR-iqEfGNfcIvUHsISw" points="[0, 0, -147, -66]$[147, 66, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ApdyTuiqEfGNfcIvUHsISw" id="(1.0,0.4925373134328358)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ApdyT-iqEfGNfcIvUHsISw" id="(0.0,0.4925373134328358)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_BJbE-OiqEfGNfcIvUHsISw" type="4001" element="_BJbEteiqEfGNfcIvUHsISw" source="_U6uhcOipEfGNfcIvUHsISw" target="_OC4nQOimEfGNfcIvUHsISw">
+          <children xmi:type="notation:Node" xmi:id="_BJk1sOiqEfGNfcIvUHsISw" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_BJk1seiqEfGNfcIvUHsISw" x="-3" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_BJk1suiqEfGNfcIvUHsISw" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_BJk1s-iqEfGNfcIvUHsISw" x="2" y="8"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_BJk1tOiqEfGNfcIvUHsISw" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_BJk1teiqEfGNfcIvUHsISw" x="2" y="9"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_BJbE-eiqEfGNfcIvUHsISw"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_BJbE-uiqEfGNfcIvUHsISw" fontName="Segoe UI" fontHeight="10"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_BJbE--iqEfGNfcIvUHsISw" points="[0, 0, -131, 48]$[131, -48, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_BJk1tuiqEfGNfcIvUHsISw" id="(1.0,0.6268656716417911)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_BJk1t-iqEfGNfcIvUHsISw" id="(0.0,0.5373134328358209)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_B8ikF-iqEfGNfcIvUHsISw" type="4001" element="_B8ij0OiqEfGNfcIvUHsISw" source="_2-ih4OilEfGNfcIvUHsISw" target="_xN4x4OilEfGNfcIvUHsISw">
+          <children xmi:type="notation:Node" xmi:id="_B8ikG-iqEfGNfcIvUHsISw" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_B8ikHOiqEfGNfcIvUHsISw" x="-1" y="-8"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_B8ikHeiqEfGNfcIvUHsISw" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_B8ikHuiqEfGNfcIvUHsISw" x="2" y="15"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_B8ikH-iqEfGNfcIvUHsISw" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_B8ikIOiqEfGNfcIvUHsISw" x="5" y="11"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_B8ikGOiqEfGNfcIvUHsISw"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_B8ikGeiqEfGNfcIvUHsISw" fontName="Segoe UI" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_B8ikGuiqEfGNfcIvUHsISw" points="[-76, -1, 342, 3]$[-363, -4, 55, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_B8ikIeiqEfGNfcIvUHsISw" id="(0.5,0.5)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_B8ikIuiqEfGNfcIvUHsISw" id="(0.5,0.5)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_ct_0EOiqEfGNfcIvUHsISw" type="4001" element="_ct8w0OiqEfGNfcIvUHsISw" source="_aCpoT-iqEfGNfcIvUHsISw" target="_xN4x4OilEfGNfcIvUHsISw">
+          <children xmi:type="notation:Node" xmi:id="_ct_0FOiqEfGNfcIvUHsISw" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ct_0FeiqEfGNfcIvUHsISw" x="4" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_ct_0FuiqEfGNfcIvUHsISw" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ct_0F-iqEfGNfcIvUHsISw" x="1" y="8"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_ct_0GOiqEfGNfcIvUHsISw" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ct_0GeiqEfGNfcIvUHsISw" x="2" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_ct_0EeiqEfGNfcIvUHsISw"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_ct_0EuiqEfGNfcIvUHsISw" fontName="Segoe UI" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_ct_0E-iqEfGNfcIvUHsISw" points="[-26, -30, 233, 270]$[-222, -257, 37, 43]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ct_0GuiqEfGNfcIvUHsISw" id="(0.5,0.5)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ct_0G-iqEfGNfcIvUHsISw" id="(0.5,0.5)"/>
+        </edges>
+      </data>
+    </ownedAnnotationEntries>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_u3lB0-ilEfGNfcIvUHsISw" name="USER" outgoingEdges="_VuMtKOimEfGNfcIvUHsISw _WKV2oOimEfGNfcIvUHsISw _WzvY9OimEfGNfcIvUHsISw" incomingEdges="_6eh21OilEfGNfcIvUHsISw" width="3" height="3" resizeKind="NSEW">
+      <target xmi:type="uml:Actor" href="model.uml#_u3lB0OilEfGNfcIvUHsISw"/>
+      <semanticElements xmi:type="uml:Actor" href="model.uml#_u3lB0OilEfGNfcIvUHsISw"/>
+      <semanticElements xmi:type="ecore:EAnnotation" href="model.uml#_u3lB0eilEfGNfcIvUHsISw"/>
+      <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_u3lB1OilEfGNfcIvUHsISw" labelSize="9" showIcon="false" labelColor="39,76,114" workspacePath="/org.obeonetwork.dsl.uml2.design/images/actor.svg">
+        <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Capture']/@ownedRepresentations[name='Use%20Case%20Diagram']/@defaultLayer/@nodeMappings[name='UCD_Actor']/@conditionnalStyles.0/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Capture']/@ownedRepresentations[name='Use%20Case%20Diagram']/@defaultLayer/@nodeMappings[name='UCD_Actor']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_xNuZ0eilEfGNfcIvUHsISw" name="ECU" incomingEdges="_zavrA-ilEfGNfcIvUHsISw _mTnx7-inEfGNfcIvUHsISw _eNMLVOipEfGNfcIvUHsISw _B8ij0OiqEfGNfcIvUHsISw _ct8w0OiqEfGNfcIvUHsISw" width="5" height="5" resizeKind="NSEW">
+      <target xmi:type="uml:Actor" href="model.uml#_xNuZ0OilEfGNfcIvUHsISw"/>
+      <semanticElements xmi:type="uml:Actor" href="model.uml#_xNuZ0OilEfGNfcIvUHsISw"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:Square" uid="_xN0gcOilEfGNfcIvUHsISw" labelSize="9" showIcon="false" labelColor="39,76,114" borderSize="1" borderSizeComputationExpression="1" borderColor="39,76,114" labelPosition="node" width="5" height="5" color="255,255,255">
+        <description xmi:type="style:SquareDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Capture']/@ownedRepresentations[name='Use%20Case%20Diagram']/@defaultLayer/@nodeMappings[name='UCD_Actor']/@conditionnalStyles.1/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Capture']/@ownedRepresentations[name='Use%20Case%20Diagram']/@defaultLayer/@nodeMappings[name='UCD_Actor']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_-48pIeikEfGNfcIvUHsISw" name="ECU_use_case" width="12" height="10">
+      <target xmi:type="uml:Component" href="model.uml#_-48pIOikEfGNfcIvUHsISw"/>
+      <semanticElements xmi:type="uml:Component" href="model.uml#_-48pIOikEfGNfcIvUHsISw"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_-5GaIOikEfGNfcIvUHsISw" borderSize="2" borderSizeComputationExpression="2" borderColor="110,132,132" backgroundStyle="Liquid" foregroundColor="255,255,255">
+        <labelFormat>bold</labelFormat>
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Capture']/@ownedRepresentations[name='Use%20Case%20Diagram']/@defaultLayer/@containerMappings[name='UCD_Subject']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Capture']/@ownedRepresentations[name='Use%20Case%20Diagram']/@defaultLayer/@containerMappings[name='UCD_Subject']"/>
+      <ownedDiagramElements xmi:type="diagram:DNode" uid="_BhM6QOikEfGNfcIvUHsISw" name="Toggle LED" outgoingEdges="_zavrA-ilEfGNfcIvUHsISw" width="14" height="14" resizeKind="NSEW">
+        <target xmi:type="uml:UseCase" href="model.uml#_BhIBwOikEfGNfcIvUHsISw"/>
+        <semanticElements xmi:type="uml:UseCase" href="model.uml#_BhIBwOikEfGNfcIvUHsISw"/>
+        <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+        <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+        <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+        <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_BhM6QeikEfGNfcIvUHsISw" labelSize="9" showIcon="false" labelColor="39,76,114" labelPosition="node" workspacePath="/org.obeonetwork.dsl.uml2.design/images/use_case.svg">
+          <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Capture']/@ownedRepresentations[name='Use%20Case%20Diagram']/@defaultLayer/@nodeMappings[name='UCD_UseCase']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Capture']/@ownedRepresentations[name='Use%20Case%20Diagram']/@defaultLayer/@nodeMappings[name='UCD_UseCase']"/>
+      </ownedDiagramElements>
+      <ownedDiagramElements xmi:type="diagram:DNode" uid="_2-amEOilEfGNfcIvUHsISw" name="Accélérer" outgoingEdges="_6eh21OilEfGNfcIvUHsISw _B8ij0OiqEfGNfcIvUHsISw" width="14" height="14" resizeKind="NSEW">
+        <target xmi:type="uml:UseCase" href="model.uml#_2-VtkOilEfGNfcIvUHsISw"/>
+        <semanticElements xmi:type="uml:UseCase" href="model.uml#_2-VtkOilEfGNfcIvUHsISw"/>
+        <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+        <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+        <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+        <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_2-amEeilEfGNfcIvUHsISw" labelSize="9" showIcon="false" labelColor="39,76,114" labelPosition="node" workspacePath="/org.obeonetwork.dsl.uml2.design/images/use_case.svg">
+          <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Capture']/@ownedRepresentations[name='Use%20Case%20Diagram']/@defaultLayer/@nodeMappings[name='UCD_UseCase']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Capture']/@ownedRepresentations[name='Use%20Case%20Diagram']/@defaultLayer/@nodeMappings[name='UCD_UseCase']"/>
+      </ownedDiagramElements>
+      <ownedDiagramElements xmi:type="diagram:DNode" uid="_LDRbgOimEfGNfcIvUHsISw" name="Enclencher frein à main" incomingEdges="_VuMtKOimEfGNfcIvUHsISw" width="14" height="14" resizeKind="NSEW">
+        <target xmi:type="uml:UseCase" href="model.uml#_LDL78OimEfGNfcIvUHsISw"/>
+        <semanticElements xmi:type="uml:UseCase" href="model.uml#_LDL78OimEfGNfcIvUHsISw"/>
+        <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+        <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+        <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+        <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_LDRbgeimEfGNfcIvUHsISw" labelSize="9" showIcon="false" labelColor="39,76,114" labelPosition="node" workspacePath="/org.obeonetwork.dsl.uml2.design/images/use_case.svg">
+          <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Capture']/@ownedRepresentations[name='Use%20Case%20Diagram']/@defaultLayer/@nodeMappings[name='UCD_UseCase']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Capture']/@ownedRepresentations[name='Use%20Case%20Diagram']/@defaultLayer/@nodeMappings[name='UCD_UseCase']"/>
+      </ownedDiagramElements>
+      <ownedDiagramElements xmi:type="diagram:DNode" uid="_OCygoeimEfGNfcIvUHsISw" name="Enclencher marche arrière" incomingEdges="_WKV2oOimEfGNfcIvUHsISw _ApY5weiqEfGNfcIvUHsISw _BJbEteiqEfGNfcIvUHsISw" width="14" height="14" resizeKind="NSEW">
+        <target xmi:type="uml:UseCase" href="model.uml#_OCygoOimEfGNfcIvUHsISw"/>
+        <semanticElements xmi:type="uml:UseCase" href="model.uml#_OCygoOimEfGNfcIvUHsISw"/>
+        <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+        <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+        <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+        <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_OCygouimEfGNfcIvUHsISw" labelSize="9" showIcon="false" labelColor="39,76,114" labelPosition="node" workspacePath="/org.obeonetwork.dsl.uml2.design/images/use_case.svg">
+          <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Capture']/@ownedRepresentations[name='Use%20Case%20Diagram']/@defaultLayer/@nodeMappings[name='UCD_UseCase']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Capture']/@ownedRepresentations[name='Use%20Case%20Diagram']/@defaultLayer/@nodeMappings[name='UCD_UseCase']"/>
+      </ownedDiagramElements>
+      <ownedDiagramElements xmi:type="diagram:DNode" uid="_QS8lYOimEfGNfcIvUHsISw" name="Enclencher Marche avant" incomingEdges="_WzvY9OimEfGNfcIvUHsISw" width="14" height="14" resizeKind="NSEW">
+        <target xmi:type="uml:UseCase" href="model.uml#_QS7XQOimEfGNfcIvUHsISw"/>
+        <semanticElements xmi:type="uml:UseCase" href="model.uml#_QS7XQOimEfGNfcIvUHsISw"/>
+        <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+        <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+        <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+        <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_QS8lYeimEfGNfcIvUHsISw" labelSize="9" showIcon="false" labelColor="39,76,114" labelPosition="node" workspacePath="/org.obeonetwork.dsl.uml2.design/images/use_case.svg">
+          <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Capture']/@ownedRepresentations[name='Use%20Case%20Diagram']/@defaultLayer/@nodeMappings[name='UCD_UseCase']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Capture']/@ownedRepresentations[name='Use%20Case%20Diagram']/@defaultLayer/@nodeMappings[name='UCD_UseCase']"/>
+      </ownedDiagramElements>
+      <ownedDiagramElements xmi:type="diagram:DNode" uid="_hcg48einEfGNfcIvUHsISw" name="Afficher_distance" outgoingEdges="_mTnx7-inEfGNfcIvUHsISw _ApY5weiqEfGNfcIvUHsISw" width="14" height="14" resizeKind="NSEW">
+        <target xmi:type="uml:UseCase" href="model.uml#_hcg48OinEfGNfcIvUHsISw"/>
+        <semanticElements xmi:type="uml:UseCase" href="model.uml#_hcg48OinEfGNfcIvUHsISw"/>
+        <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+        <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+        <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+        <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_hcg48uinEfGNfcIvUHsISw" labelSize="9" showIcon="false" labelColor="39,76,114" labelPosition="node" workspacePath="/org.obeonetwork.dsl.uml2.design/images/use_case.svg">
+          <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Capture']/@ownedRepresentations[name='Use%20Case%20Diagram']/@defaultLayer/@nodeMappings[name='UCD_UseCase']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Capture']/@ownedRepresentations[name='Use%20Case%20Diagram']/@defaultLayer/@nodeMappings[name='UCD_UseCase']"/>
+      </ownedDiagramElements>
+      <ownedDiagramElements xmi:type="diagram:DNode" uid="_U6eCweipEfGNfcIvUHsISw" name="Make sound backward" outgoingEdges="_eNMLVOipEfGNfcIvUHsISw _BJbEteiqEfGNfcIvUHsISw" width="14" height="14" resizeKind="NSEW">
+        <target xmi:type="uml:UseCase" href="model.uml#_U6eCwOipEfGNfcIvUHsISw"/>
+        <semanticElements xmi:type="uml:UseCase" href="model.uml#_U6eCwOipEfGNfcIvUHsISw"/>
+        <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+        <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+        <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+        <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_U6eCwuipEfGNfcIvUHsISw" labelSize="9" showIcon="false" labelColor="39,76,114" labelPosition="node" workspacePath="/org.obeonetwork.dsl.uml2.design/images/use_case.svg">
+          <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Capture']/@ownedRepresentations[name='Use%20Case%20Diagram']/@defaultLayer/@nodeMappings[name='UCD_UseCase']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Capture']/@ownedRepresentations[name='Use%20Case%20Diagram']/@defaultLayer/@nodeMappings[name='UCD_UseCase']"/>
+      </ownedDiagramElements>
+      <ownedDiagramElements xmi:type="diagram:DNode" uid="_aCoZ8eiqEfGNfcIvUHsISw" name="Notifier cognement" outgoingEdges="_ct8w0OiqEfGNfcIvUHsISw" width="14" height="14" resizeKind="NSEW">
+        <target xmi:type="uml:UseCase" href="model.uml#_aCoZ8OiqEfGNfcIvUHsISw"/>
+        <semanticElements xmi:type="uml:UseCase" href="model.uml#_aCoZ8OiqEfGNfcIvUHsISw"/>
+        <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+        <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+        <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+        <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_aCoZ8uiqEfGNfcIvUHsISw" labelSize="9" showIcon="false" labelColor="39,76,114" labelPosition="node" workspacePath="/org.obeonetwork.dsl.uml2.design/images/use_case.svg">
+          <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Capture']/@ownedRepresentations[name='Use%20Case%20Diagram']/@defaultLayer/@nodeMappings[name='UCD_UseCase']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Capture']/@ownedRepresentations[name='Use%20Case%20Diagram']/@defaultLayer/@nodeMappings[name='UCD_UseCase']"/>
+      </ownedDiagramElements>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_zavrA-ilEfGNfcIvUHsISw" sourceNode="_BhM6QOikEfGNfcIvUHsISw" targetNode="_xNuZ0eilEfGNfcIvUHsISw">
+      <target xmi:type="uml:Association" href="model.uml#_zavrAOilEfGNfcIvUHsISw"/>
+      <semanticElements xmi:type="uml:Association" href="model.uml#_zavrAOilEfGNfcIvUHsISw"/>
+      <semanticElements xmi:type="uml:Property" href="model.uml#_zavrAuilEfGNfcIvUHsISw"/>
+      <semanticElements xmi:type="uml:Property" href="model.uml#_zavrAeilEfGNfcIvUHsISw"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_zavrBOilEfGNfcIvUHsISw" targetArrow="NoDecoration" strokeColor="39,76,114">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Capture']/@ownedRepresentations[name='Use%20Case%20Diagram']/@defaultLayer/@edgeMappings[name='UCD_Association']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_zavrBeilEfGNfcIvUHsISw" showIcon="false"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Capture']/@ownedRepresentations[name='Use%20Case%20Diagram']/@defaultLayer/@edgeMappings[name='UCD_Association']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_6eh21OilEfGNfcIvUHsISw" sourceNode="_2-amEOilEfGNfcIvUHsISw" targetNode="_u3lB0-ilEfGNfcIvUHsISw">
+      <target xmi:type="uml:Association" href="model.uml#_6ebwMOilEfGNfcIvUHsISw"/>
+      <semanticElements xmi:type="uml:Association" href="model.uml#_6ebwMOilEfGNfcIvUHsISw"/>
+      <semanticElements xmi:type="uml:Property" href="model.uml#_6egosOilEfGNfcIvUHsISw"/>
+      <semanticElements xmi:type="uml:Property" href="model.uml#_6ebwMeilEfGNfcIvUHsISw"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_6eh21eilEfGNfcIvUHsISw" targetArrow="NoDecoration" strokeColor="39,76,114">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Capture']/@ownedRepresentations[name='Use%20Case%20Diagram']/@defaultLayer/@edgeMappings[name='UCD_Association']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_6eh21uilEfGNfcIvUHsISw" showIcon="false"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Capture']/@ownedRepresentations[name='Use%20Case%20Diagram']/@defaultLayer/@edgeMappings[name='UCD_Association']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_VuMtKOimEfGNfcIvUHsISw" sourceNode="_u3lB0-ilEfGNfcIvUHsISw" targetNode="_LDRbgOimEfGNfcIvUHsISw">
+      <target xmi:type="uml:Association" href="model.uml#_VuDjMOimEfGNfcIvUHsISw"/>
+      <semanticElements xmi:type="uml:Association" href="model.uml#_VuDjMOimEfGNfcIvUHsISw"/>
+      <semanticElements xmi:type="uml:Property" href="model.uml#_VuDjMuimEfGNfcIvUHsISw"/>
+      <semanticElements xmi:type="uml:Property" href="model.uml#_VuDjMeimEfGNfcIvUHsISw"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_VuMtKeimEfGNfcIvUHsISw" targetArrow="NoDecoration" strokeColor="39,76,114">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Capture']/@ownedRepresentations[name='Use%20Case%20Diagram']/@defaultLayer/@edgeMappings[name='UCD_Association']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_VuMtKuimEfGNfcIvUHsISw" showIcon="false"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Capture']/@ownedRepresentations[name='Use%20Case%20Diagram']/@defaultLayer/@edgeMappings[name='UCD_Association']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_WKV2oOimEfGNfcIvUHsISw" sourceNode="_u3lB0-ilEfGNfcIvUHsISw" targetNode="_OCygoeimEfGNfcIvUHsISw">
+      <target xmi:type="uml:Association" href="model.uml#_WKPI4OimEfGNfcIvUHsISw"/>
+      <semanticElements xmi:type="uml:Association" href="model.uml#_WKPI4OimEfGNfcIvUHsISw"/>
+      <semanticElements xmi:type="uml:Property" href="model.uml#_WKPI4uimEfGNfcIvUHsISw"/>
+      <semanticElements xmi:type="uml:Property" href="model.uml#_WKPI4eimEfGNfcIvUHsISw"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_WKV2oeimEfGNfcIvUHsISw" targetArrow="NoDecoration" strokeColor="39,76,114">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Capture']/@ownedRepresentations[name='Use%20Case%20Diagram']/@defaultLayer/@edgeMappings[name='UCD_Association']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_WKV2ouimEfGNfcIvUHsISw" showIcon="false"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Capture']/@ownedRepresentations[name='Use%20Case%20Diagram']/@defaultLayer/@edgeMappings[name='UCD_Association']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_WzvY9OimEfGNfcIvUHsISw" sourceNode="_u3lB0-ilEfGNfcIvUHsISw" targetNode="_QS8lYOimEfGNfcIvUHsISw">
+      <target xmi:type="uml:Association" href="model.uml#_Wzln4OimEfGNfcIvUHsISw"/>
+      <semanticElements xmi:type="uml:Association" href="model.uml#_Wzln4OimEfGNfcIvUHsISw"/>
+      <semanticElements xmi:type="uml:Property" href="model.uml#_Wzln4uimEfGNfcIvUHsISw"/>
+      <semanticElements xmi:type="uml:Property" href="model.uml#_Wzln4eimEfGNfcIvUHsISw"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_WzvY9eimEfGNfcIvUHsISw" targetArrow="NoDecoration" strokeColor="39,76,114">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Capture']/@ownedRepresentations[name='Use%20Case%20Diagram']/@defaultLayer/@edgeMappings[name='UCD_Association']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_WzvY9uimEfGNfcIvUHsISw" showIcon="false"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Capture']/@ownedRepresentations[name='Use%20Case%20Diagram']/@defaultLayer/@edgeMappings[name='UCD_Association']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_mTnx7-inEfGNfcIvUHsISw" sourceNode="_hcg48einEfGNfcIvUHsISw" targetNode="_xNuZ0eilEfGNfcIvUHsISw">
+      <target xmi:type="uml:Association" href="model.uml#_mTnx0OinEfGNfcIvUHsISw"/>
+      <semanticElements xmi:type="uml:Association" href="model.uml#_mTnx0OinEfGNfcIvUHsISw"/>
+      <semanticElements xmi:type="uml:Property" href="model.uml#_mTnx0uinEfGNfcIvUHsISw"/>
+      <semanticElements xmi:type="uml:Property" href="model.uml#_mTnx0einEfGNfcIvUHsISw"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_mTnx8OinEfGNfcIvUHsISw" targetArrow="NoDecoration" strokeColor="39,76,114">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Capture']/@ownedRepresentations[name='Use%20Case%20Diagram']/@defaultLayer/@edgeMappings[name='UCD_Association']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_mTnx8einEfGNfcIvUHsISw" showIcon="false"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Capture']/@ownedRepresentations[name='Use%20Case%20Diagram']/@defaultLayer/@edgeMappings[name='UCD_Association']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_eNMLVOipEfGNfcIvUHsISw" sourceNode="_U6eCweipEfGNfcIvUHsISw" targetNode="_xNuZ0eilEfGNfcIvUHsISw">
+      <target xmi:type="uml:Association" href="model.uml#_eNGEsOipEfGNfcIvUHsISw"/>
+      <semanticElements xmi:type="uml:Association" href="model.uml#_eNGEsOipEfGNfcIvUHsISw"/>
+      <semanticElements xmi:type="uml:Property" href="model.uml#_eNKWIeipEfGNfcIvUHsISw"/>
+      <semanticElements xmi:type="uml:Property" href="model.uml#_eNKWIOipEfGNfcIvUHsISw"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_eNMLVeipEfGNfcIvUHsISw" targetArrow="NoDecoration" strokeColor="39,76,114">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Capture']/@ownedRepresentations[name='Use%20Case%20Diagram']/@defaultLayer/@edgeMappings[name='UCD_Association']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_eNMLVuipEfGNfcIvUHsISw" showIcon="false"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Capture']/@ownedRepresentations[name='Use%20Case%20Diagram']/@defaultLayer/@edgeMappings[name='UCD_Association']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_ApY5weiqEfGNfcIvUHsISw" name="« include »" sourceNode="_hcg48einEfGNfcIvUHsISw" targetNode="_OCygoeimEfGNfcIvUHsISw">
+      <target xmi:type="uml:Include" href="model.uml#_ApY5wOiqEfGNfcIvUHsISw"/>
+      <semanticElements xmi:type="uml:Include" href="model.uml#_ApY5wOiqEfGNfcIvUHsISw"/>
+      <semanticElements xmi:type="uml:UseCase" href="model.uml#_OCygoOimEfGNfcIvUHsISw"/>
+      <semanticElements xmi:type="uml:UseCase" href="model.uml#_hcg48OinEfGNfcIvUHsISw"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_ApY5wuiqEfGNfcIvUHsISw" lineStyle="dash" strokeColor="0,0,0">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Capture']/@ownedRepresentations[name='Use%20Case%20Diagram']/@defaultLayer/@edgeMappings[name='UCD_Include']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_ApY5w-iqEfGNfcIvUHsISw" labelSize="10" showIcon="false"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Capture']/@ownedRepresentations[name='Use%20Case%20Diagram']/@defaultLayer/@edgeMappings[name='UCD_Include']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_BJbEteiqEfGNfcIvUHsISw" name="« include »" sourceNode="_U6eCweipEfGNfcIvUHsISw" targetNode="_OCygoeimEfGNfcIvUHsISw">
+      <target xmi:type="uml:Include" href="model.uml#_BJbEsOiqEfGNfcIvUHsISw"/>
+      <semanticElements xmi:type="uml:Include" href="model.uml#_BJbEsOiqEfGNfcIvUHsISw"/>
+      <semanticElements xmi:type="uml:UseCase" href="model.uml#_OCygoOimEfGNfcIvUHsISw"/>
+      <semanticElements xmi:type="uml:UseCase" href="model.uml#_U6eCwOipEfGNfcIvUHsISw"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_BJbEtuiqEfGNfcIvUHsISw" lineStyle="dash" strokeColor="0,0,0">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Capture']/@ownedRepresentations[name='Use%20Case%20Diagram']/@defaultLayer/@edgeMappings[name='UCD_Include']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_BJbEt-iqEfGNfcIvUHsISw" labelSize="10" showIcon="false"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Capture']/@ownedRepresentations[name='Use%20Case%20Diagram']/@defaultLayer/@edgeMappings[name='UCD_Include']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_B8ij0OiqEfGNfcIvUHsISw" sourceNode="_2-amEOilEfGNfcIvUHsISw" targetNode="_xNuZ0eilEfGNfcIvUHsISw">
+      <target xmi:type="uml:Association" href="model.uml#_B8YysOiqEfGNfcIvUHsISw"/>
+      <semanticElements xmi:type="uml:Association" href="model.uml#_B8YysOiqEfGNfcIvUHsISw"/>
+      <semanticElements xmi:type="uml:Property" href="model.uml#_B8YysuiqEfGNfcIvUHsISw"/>
+      <semanticElements xmi:type="uml:Property" href="model.uml#_B8YyseiqEfGNfcIvUHsISw"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_B8ij0eiqEfGNfcIvUHsISw" targetArrow="NoDecoration" strokeColor="39,76,114">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Capture']/@ownedRepresentations[name='Use%20Case%20Diagram']/@defaultLayer/@edgeMappings[name='UCD_Association']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_B8ij0uiqEfGNfcIvUHsISw" showIcon="false"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Capture']/@ownedRepresentations[name='Use%20Case%20Diagram']/@defaultLayer/@edgeMappings[name='UCD_Association']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_ct8w0OiqEfGNfcIvUHsISw" sourceNode="_aCoZ8eiqEfGNfcIvUHsISw" targetNode="_xNuZ0eilEfGNfcIvUHsISw">
+      <target xmi:type="uml:Association" href="model.uml#_ct0N0OiqEfGNfcIvUHsISw"/>
+      <semanticElements xmi:type="uml:Association" href="model.uml#_ct0N0OiqEfGNfcIvUHsISw"/>
+      <semanticElements xmi:type="uml:Property" href="model.uml#_ct0N0uiqEfGNfcIvUHsISw"/>
+      <semanticElements xmi:type="uml:Property" href="model.uml#_ct0N0eiqEfGNfcIvUHsISw"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_ct8w0eiqEfGNfcIvUHsISw" targetArrow="NoDecoration" strokeColor="39,76,114">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Capture']/@ownedRepresentations[name='Use%20Case%20Diagram']/@defaultLayer/@edgeMappings[name='UCD_Association']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_ct8w0uiqEfGNfcIvUHsISw" showIcon="false"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Capture']/@ownedRepresentations[name='Use%20Case%20Diagram']/@defaultLayer/@edgeMappings[name='UCD_Association']"/>
+    </ownedDiagramElements>
+    <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Capture']/@ownedRepresentations[name='Use%20Case%20Diagram']"/>
+    <filterVariableHistory xmi:type="diagram:FilterVariableHistory" uid="__sbJ8OijEfGNfcIvUHsISw"/>
+    <activatedLayers xmi:type="description_1:Layer" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Capture']/@ownedRepresentations[name='Use%20Case%20Diagram']/@defaultLayer"/>
+    <target xmi:type="uml:Model" href="model.uml#_lfPEUOijEfGNfcIvUHsISw"/>
+  </diagram:DSemanticDiagram>
+</xmi:XMI>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_lfPEUOijEfGNfcIvUHsISw" name="NewModel">
+  <packagedElement xmi:type="uml:Component" xmi:id="_-48pIOikEfGNfcIvUHsISw" name="ECU_use_case" useCase="_BhIBwOikEfGNfcIvUHsISw _2-VtkOilEfGNfcIvUHsISw _LDL78OimEfGNfcIvUHsISw _OCygoOimEfGNfcIvUHsISw _QS7XQOimEfGNfcIvUHsISw _hcg48OinEfGNfcIvUHsISw _U6eCwOipEfGNfcIvUHsISw _aCoZ8OiqEfGNfcIvUHsISw">
+    <ownedUseCase xmi:id="_BhIBwOikEfGNfcIvUHsISw" name="Toggle LED" subject="_-48pIOikEfGNfcIvUHsISw"/>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_2-VtkOilEfGNfcIvUHsISw" name="Accélérer" subject="_-48pIOikEfGNfcIvUHsISw"/>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_LDL78OimEfGNfcIvUHsISw" name="Enclencher frein à main" subject="_-48pIOikEfGNfcIvUHsISw"/>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_OCygoOimEfGNfcIvUHsISw" name="Enclencher marche arrière" subject="_-48pIOikEfGNfcIvUHsISw"/>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_QS7XQOimEfGNfcIvUHsISw" name="Enclencher Marche avant" subject="_-48pIOikEfGNfcIvUHsISw"/>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_hcg48OinEfGNfcIvUHsISw" name="Afficher_distance" subject="_-48pIOikEfGNfcIvUHsISw">
+      <include xmi:id="_ApY5wOiqEfGNfcIvUHsISw" addition="_OCygoOimEfGNfcIvUHsISw"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_U6eCwOipEfGNfcIvUHsISw" name="Make sound backward" subject="_-48pIOikEfGNfcIvUHsISw">
+      <include xmi:id="_BJbEsOiqEfGNfcIvUHsISw" addition="_OCygoOimEfGNfcIvUHsISw"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_aCoZ8OiqEfGNfcIvUHsISw" name="Notifier cognement" subject="_-48pIOikEfGNfcIvUHsISw"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_GXNKcOilEfGNfcIvUHsISw" memberEnd="_GXQNwOilEfGNfcIvUHsISw _GXQNweilEfGNfcIvUHsISw">
+    <ownedEnd xmi:id="_GXQNwOilEfGNfcIvUHsISw" association="_GXNKcOilEfGNfcIvUHsISw"/>
+    <ownedEnd xmi:id="_GXQNweilEfGNfcIvUHsISw" type="_BhIBwOikEfGNfcIvUHsISw" association="_GXNKcOilEfGNfcIvUHsISw"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_QhtPkOilEfGNfcIvUHsISw" memberEnd="_QhtPkeilEfGNfcIvUHsISw _QhtPkuilEfGNfcIvUHsISw">
+    <ownedEnd xmi:id="_QhtPkeilEfGNfcIvUHsISw" association="_QhtPkOilEfGNfcIvUHsISw"/>
+    <ownedEnd xmi:id="_QhtPkuilEfGNfcIvUHsISw" association="_QhtPkOilEfGNfcIvUHsISw"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Actor" xmi:id="_u3lB0OilEfGNfcIvUHsISw" name="USER">
+    <eAnnotations xmi:id="_u3lB0eilEfGNfcIvUHsISw" source="http://www.eclipse.org/uml2/2.0.0/UML">
+      <details xmi:id="_u3lB0uilEfGNfcIvUHsISw" key="Human"/>
+    </eAnnotations>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Actor" xmi:id="_xNuZ0OilEfGNfcIvUHsISw" name="ECU"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_zavrAOilEfGNfcIvUHsISw" memberEnd="_zavrAeilEfGNfcIvUHsISw _zavrAuilEfGNfcIvUHsISw">
+    <ownedEnd xmi:id="_zavrAeilEfGNfcIvUHsISw" type="_xNuZ0OilEfGNfcIvUHsISw" association="_zavrAOilEfGNfcIvUHsISw"/>
+    <ownedEnd xmi:id="_zavrAuilEfGNfcIvUHsISw" type="_BhIBwOikEfGNfcIvUHsISw" association="_zavrAOilEfGNfcIvUHsISw"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_z7UogOilEfGNfcIvUHsISw" memberEnd="_z7UogeilEfGNfcIvUHsISw _z7UoguilEfGNfcIvUHsISw">
+    <ownedEnd xmi:id="_z7UogeilEfGNfcIvUHsISw" type="_xNuZ0OilEfGNfcIvUHsISw" association="_z7UogOilEfGNfcIvUHsISw"/>
+    <ownedEnd xmi:id="_z7UoguilEfGNfcIvUHsISw" association="_z7UogOilEfGNfcIvUHsISw"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_6ebwMOilEfGNfcIvUHsISw" memberEnd="_6ebwMeilEfGNfcIvUHsISw _6egosOilEfGNfcIvUHsISw">
+    <ownedEnd xmi:id="_6ebwMeilEfGNfcIvUHsISw" type="_u3lB0OilEfGNfcIvUHsISw" association="_6ebwMOilEfGNfcIvUHsISw"/>
+    <ownedEnd xmi:id="_6egosOilEfGNfcIvUHsISw" type="_2-VtkOilEfGNfcIvUHsISw" association="_6ebwMOilEfGNfcIvUHsISw"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_VuDjMOimEfGNfcIvUHsISw" memberEnd="_VuDjMeimEfGNfcIvUHsISw _VuDjMuimEfGNfcIvUHsISw">
+    <ownedEnd xmi:id="_VuDjMeimEfGNfcIvUHsISw" type="_LDL78OimEfGNfcIvUHsISw" association="_VuDjMOimEfGNfcIvUHsISw"/>
+    <ownedEnd xmi:id="_VuDjMuimEfGNfcIvUHsISw" type="_u3lB0OilEfGNfcIvUHsISw" association="_VuDjMOimEfGNfcIvUHsISw"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_WKPI4OimEfGNfcIvUHsISw" memberEnd="_WKPI4eimEfGNfcIvUHsISw _WKPI4uimEfGNfcIvUHsISw">
+    <ownedEnd xmi:id="_WKPI4eimEfGNfcIvUHsISw" type="_OCygoOimEfGNfcIvUHsISw" association="_WKPI4OimEfGNfcIvUHsISw"/>
+    <ownedEnd xmi:id="_WKPI4uimEfGNfcIvUHsISw" type="_u3lB0OilEfGNfcIvUHsISw" association="_WKPI4OimEfGNfcIvUHsISw"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_Wzln4OimEfGNfcIvUHsISw" memberEnd="_Wzln4eimEfGNfcIvUHsISw _Wzln4uimEfGNfcIvUHsISw">
+    <ownedEnd xmi:id="_Wzln4eimEfGNfcIvUHsISw" type="_QS7XQOimEfGNfcIvUHsISw" association="_Wzln4OimEfGNfcIvUHsISw"/>
+    <ownedEnd xmi:id="_Wzln4uimEfGNfcIvUHsISw" type="_u3lB0OilEfGNfcIvUHsISw" association="_Wzln4OimEfGNfcIvUHsISw"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_Zya7EOinEfGNfcIvUHsISw" memberEnd="_Zya7EeinEfGNfcIvUHsISw _Zya7EuinEfGNfcIvUHsISw">
+    <ownedEnd xmi:id="_Zya7EeinEfGNfcIvUHsISw" type="_xNuZ0OilEfGNfcIvUHsISw" association="_Zya7EOinEfGNfcIvUHsISw"/>
+    <ownedEnd xmi:id="_Zya7EuinEfGNfcIvUHsISw" association="_Zya7EOinEfGNfcIvUHsISw"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_mTnx0OinEfGNfcIvUHsISw" memberEnd="_mTnx0einEfGNfcIvUHsISw _mTnx0uinEfGNfcIvUHsISw">
+    <ownedEnd xmi:id="_mTnx0einEfGNfcIvUHsISw" type="_xNuZ0OilEfGNfcIvUHsISw" association="_mTnx0OinEfGNfcIvUHsISw"/>
+    <ownedEnd xmi:id="_mTnx0uinEfGNfcIvUHsISw" type="_hcg48OinEfGNfcIvUHsISw" association="_mTnx0OinEfGNfcIvUHsISw"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_eNGEsOipEfGNfcIvUHsISw" memberEnd="_eNKWIOipEfGNfcIvUHsISw _eNKWIeipEfGNfcIvUHsISw">
+    <ownedEnd xmi:id="_eNKWIOipEfGNfcIvUHsISw" type="_xNuZ0OilEfGNfcIvUHsISw" association="_eNGEsOipEfGNfcIvUHsISw"/>
+    <ownedEnd xmi:id="_eNKWIeipEfGNfcIvUHsISw" type="_U6eCwOipEfGNfcIvUHsISw" association="_eNGEsOipEfGNfcIvUHsISw"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_B8YysOiqEfGNfcIvUHsISw" memberEnd="_B8YyseiqEfGNfcIvUHsISw _B8YysuiqEfGNfcIvUHsISw">
+    <ownedEnd xmi:id="_B8YyseiqEfGNfcIvUHsISw" type="_xNuZ0OilEfGNfcIvUHsISw" association="_B8YysOiqEfGNfcIvUHsISw"/>
+    <ownedEnd xmi:id="_B8YysuiqEfGNfcIvUHsISw" type="_2-VtkOilEfGNfcIvUHsISw" association="_B8YysOiqEfGNfcIvUHsISw"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_ct0N0OiqEfGNfcIvUHsISw" memberEnd="_ct0N0eiqEfGNfcIvUHsISw _ct0N0uiqEfGNfcIvUHsISw">
+    <ownedEnd xmi:id="_ct0N0eiqEfGNfcIvUHsISw" type="_xNuZ0OilEfGNfcIvUHsISw" association="_ct0N0OiqEfGNfcIvUHsISw"/>
+    <ownedEnd xmi:id="_ct0N0uiqEfGNfcIvUHsISw" type="_aCoZ8OiqEfGNfcIvUHsISw" association="_ct0N0OiqEfGNfcIvUHsISw"/>
+  </packagedElement>
+</uml:Model>

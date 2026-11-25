@@ -1,0 +1,24 @@
+Liste des capteurs et actionneurs du projet
+
+Capteurs -----------------------------------------------------------
+
+Ultrason : Radar de recul
+Température : Température simulée du liquide de refroidissement
+Touch : Pour le cognement
+Luminosité : Pour les phares automatiques
+Bouton_frein: Frein à main
+Bouton_direction : Marche avant/Arrière
+Rotary angle sensor : Pédale
+
+--------------------------------------------------------------------
+
+
+Actionneurs --------------------------------------------------------
+
+Led : Les phares
+Buzzer : Radar de recul
+Ecran LCD : Radar de recul (+vitesse)
+
+--------------------------------------------------------------------
+
+Redéfinition opérateur [] : Exemple température à un instant donné (Temperature[5] renvoie la température à l'instant 5 dans notre vecteur stocké de température)
