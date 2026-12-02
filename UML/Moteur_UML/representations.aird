@@ -594,6 +594,18 @@
             <labelColor xmi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
           </endLabelStyleDescription>
         </computedStyleDescriptions>
+        <computedStyleDescriptions xmi:type="style:EdgeStyleDescription" xmi:id="_JdE78Oi1EfGNfcIvUHsISw">
+          <strokeColor xmi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='gray']"/>
+          <beginLabelStyleDescription xmi:type="style:BeginLabelStyleDescription" xmi:id="_JdE78ei1EfGNfcIvUHsISw" showIcon="false" labelExpression="aql:self.computeAssociationBeginLabel()">
+            <labelColor xmi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+          </beginLabelStyleDescription>
+          <centerLabelStyleDescription xmi:type="style:CenterLabelStyleDescription" xmi:id="_JdE78ui1EfGNfcIvUHsISw" showIcon="false" labelExpression="service:computeUmlLabel">
+            <labelColor xmi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+          </centerLabelStyleDescription>
+          <endLabelStyleDescription xmi:type="style:EndLabelStyleDescription" xmi:id="_JdE78-i1EfGNfcIvUHsISw" showIcon="false" labelExpression="aql:self.computeAssociationEndLabel()">
+            <labelColor xmi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+          </endLabelStyleDescription>
+        </computedStyleDescriptions>
       </data>
     </ownedAnnotationEntries>
     <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="__QMAQuirEfGNfcIvUHsISw" source="GMF_DIAGRAMS">
@@ -645,11 +657,27 @@
         <children xmi:type="notation:Node" xmi:id="_BonQMOisEfGNfcIvUHsISw" type="2003" element="_BoR5AOisEfGNfcIvUHsISw">
           <children xmi:type="notation:Node" xmi:id="_BooeUOisEfGNfcIvUHsISw" type="5007"/>
           <children xmi:type="notation:Node" xmi:id="_BooeUeisEfGNfcIvUHsISw" type="7004">
+            <children xmi:type="notation:Node" xmi:id="_8e2sYO4iEfGdV5BZOJcJ8g" type="3010" element="_8dTNMO4iEfGdV5BZOJcJ8g">
+              <styles xmi:type="notation:FontStyle" xmi:id="_8e2sYe4iEfGdV5BZOJcJ8g" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_8e2sYu4iEfGdV5BZOJcJ8g"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_Hgyv0O4jEfGdV5BZOJcJ8g" type="3010" element="_HfaPwe4jEfGdV5BZOJcJ8g">
+              <styles xmi:type="notation:FontStyle" xmi:id="_Hgyv0e4jEfGdV5BZOJcJ8g" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_Hgyv0u4jEfGdV5BZOJcJ8g"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_fOxoEO4jEfGdV5BZOJcJ8g" type="3010" element="_fNeAgu4jEfGdV5BZOJcJ8g">
+              <styles xmi:type="notation:FontStyle" xmi:id="_fOxoEe4jEfGdV5BZOJcJ8g" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_fOxoEu4jEfGdV5BZOJcJ8g"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_rjQ4gO4jEfGdV5BZOJcJ8g" type="3010" element="_rh2jQ-4jEfGdV5BZOJcJ8g">
+              <styles xmi:type="notation:FontStyle" xmi:id="_rjQ4ge4jEfGdV5BZOJcJ8g" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_rjQ4gu4jEfGdV5BZOJcJ8g"/>
+            </children>
             <styles xmi:type="notation:SortingStyle" xmi:id="_BooeUuisEfGNfcIvUHsISw"/>
             <styles xmi:type="notation:FilteringStyle" xmi:id="_BooeU-isEfGNfcIvUHsISw"/>
           </children>
           <styles xmi:type="notation:ShapeStyle" xmi:id="_BonQMeisEfGNfcIvUHsISw" fontName="Segoe UI" bold="true"/>
-          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_BonQMuisEfGNfcIvUHsISw" x="486" y="336" width="120" height="140"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_BonQMuisEfGNfcIvUHsISw" x="288" y="350" width="120" height="157"/>
         </children>
         <children xmi:type="notation:Node" xmi:id="_ElIEoOisEfGNfcIvUHsISw" type="2003" element="_Ek73YOisEfGNfcIvUHsISw">
           <children xmi:type="notation:Node" xmi:id="_ElIEo-isEfGNfcIvUHsISw" type="5007"/>
@@ -658,83 +686,147 @@
               <styles xmi:type="notation:FontStyle" xmi:id="_-c1bQeisEfGNfcIvUHsISw" fontName="Segoe UI" fontHeight="8"/>
               <layoutConstraint xmi:type="notation:Location" xmi:id="_-c1bQuisEfGNfcIvUHsISw"/>
             </children>
+            <children xmi:type="notation:Node" xmi:id="_WiydcO4lEfGdV5BZOJcJ8g" type="3010" element="_Whwise4lEfGdV5BZOJcJ8g">
+              <styles xmi:type="notation:FontStyle" xmi:id="_Wiydce4lEfGdV5BZOJcJ8g" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_Wiydcu4lEfGdV5BZOJcJ8g"/>
+            </children>
             <styles xmi:type="notation:SortingStyle" xmi:id="_ElIEpeisEfGNfcIvUHsISw"/>
             <styles xmi:type="notation:FilteringStyle" xmi:id="_ElIEpuisEfGNfcIvUHsISw"/>
           </children>
           <styles xmi:type="notation:ShapeStyle" xmi:id="_ElIEoeisEfGNfcIvUHsISw" fontName="Segoe UI" bold="true"/>
-          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ElIEouisEfGNfcIvUHsISw" x="948" y="483" width="120" height="129"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ElIEouisEfGNfcIvUHsISw" x="1206" y="494" width="120" height="129"/>
         </children>
         <children xmi:type="notation:Node" xmi:id="_MHGBQOisEfGNfcIvUHsISw" type="2003" element="_MG3XwOisEfGNfcIvUHsISw">
           <children xmi:type="notation:Node" xmi:id="_MHGBQ-isEfGNfcIvUHsISw" type="5007"/>
           <children xmi:type="notation:Node" xmi:id="_MHGBROisEfGNfcIvUHsISw" type="7004">
+            <children xmi:type="notation:Node" xmi:id="_0HsNIO4iEfGdV5BZOJcJ8g" type="3010" element="_0Gf6UO4iEfGdV5BZOJcJ8g">
+              <styles xmi:type="notation:FontStyle" xmi:id="_0HsNIe4iEfGdV5BZOJcJ8g" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_0HsNIu4iEfGdV5BZOJcJ8g"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_0HtbQO4iEfGdV5BZOJcJ8g" type="3010" element="_0GhvgO4iEfGdV5BZOJcJ8g">
+              <styles xmi:type="notation:FontStyle" xmi:id="_0HtbQe4iEfGdV5BZOJcJ8g" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_0HtbQu4iEfGdV5BZOJcJ8g"/>
+            </children>
             <styles xmi:type="notation:SortingStyle" xmi:id="_MHGBReisEfGNfcIvUHsISw"/>
             <styles xmi:type="notation:FilteringStyle" xmi:id="_MHGBRuisEfGNfcIvUHsISw"/>
           </children>
           <styles xmi:type="notation:ShapeStyle" xmi:id="_MHGBQeisEfGNfcIvUHsISw" fontName="Segoe UI" bold="true"/>
-          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_MHGBQuisEfGNfcIvUHsISw" x="15" y="541" width="121" height="127"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_MHGBQuisEfGNfcIvUHsISw" x="132" y="560" width="121" height="127"/>
         </children>
         <children xmi:type="notation:Node" xmi:id="_PY8MgOisEfGNfcIvUHsISw" type="2003" element="_PYuxIOisEfGNfcIvUHsISw">
           <children xmi:type="notation:Node" xmi:id="_PY8Mg-isEfGNfcIvUHsISw" type="5007"/>
           <children xmi:type="notation:Node" xmi:id="_PY8MhOisEfGNfcIvUHsISw" type="7004">
+            <children xmi:type="notation:Node" xmi:id="_nkcH8O4iEfGdV5BZOJcJ8g" type="3010" element="_njJHcO4iEfGdV5BZOJcJ8g">
+              <styles xmi:type="notation:FontStyle" xmi:id="_nkcH8e4iEfGdV5BZOJcJ8g" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_nkcH8u4iEfGdV5BZOJcJ8g"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_uAwrIO4iEfGdV5BZOJcJ8g" type="3010" element="_t_tiQe4iEfGdV5BZOJcJ8g">
+              <styles xmi:type="notation:FontStyle" xmi:id="_uAwrIe4iEfGdV5BZOJcJ8g" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_uAwrIu4iEfGdV5BZOJcJ8g"/>
+            </children>
             <styles xmi:type="notation:SortingStyle" xmi:id="_PY8MheisEfGNfcIvUHsISw"/>
             <styles xmi:type="notation:FilteringStyle" xmi:id="_PY8MhuisEfGNfcIvUHsISw"/>
           </children>
           <styles xmi:type="notation:ShapeStyle" xmi:id="_PY8MgeisEfGNfcIvUHsISw" fontName="Segoe UI" bold="true"/>
-          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_PY8MguisEfGNfcIvUHsISw" x="166" y="542" width="115" height="125"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_PY8MguisEfGNfcIvUHsISw" x="260" y="561" width="115" height="126"/>
         </children>
         <children xmi:type="notation:Node" xmi:id="_S0gUcOisEfGNfcIvUHsISw" type="2003" element="_S0WjcOisEfGNfcIvUHsISw">
           <children xmi:type="notation:Node" xmi:id="_S0gUc-isEfGNfcIvUHsISw" type="5007"/>
           <children xmi:type="notation:Node" xmi:id="_S0gUdOisEfGNfcIvUHsISw" type="7004">
+            <children xmi:type="notation:Node" xmi:id="_fVkXIO4kEfGdV5BZOJcJ8g" type="3010" element="_fUXdQO4kEfGdV5BZOJcJ8g">
+              <styles xmi:type="notation:FontStyle" xmi:id="_fVkXIe4kEfGdV5BZOJcJ8g" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_fVkXIu4kEfGdV5BZOJcJ8g"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_fVkXI-4kEfGdV5BZOJcJ8g" type="3010" element="_fUXdQu4kEfGdV5BZOJcJ8g">
+              <styles xmi:type="notation:FontStyle" xmi:id="_fVkXJO4kEfGdV5BZOJcJ8g" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_fVkXJe4kEfGdV5BZOJcJ8g"/>
+            </children>
             <styles xmi:type="notation:SortingStyle" xmi:id="_S0gUdeisEfGNfcIvUHsISw"/>
             <styles xmi:type="notation:FilteringStyle" xmi:id="_S0gUduisEfGNfcIvUHsISw"/>
           </children>
           <styles xmi:type="notation:ShapeStyle" xmi:id="_S0gUceisEfGNfcIvUHsISw" fontName="Segoe UI" bold="true"/>
-          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_S0gUcuisEfGNfcIvUHsISw" x="558" y="768" width="117" height="123"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_S0gUcuisEfGNfcIvUHsISw" x="744" y="562" width="117" height="123"/>
         </children>
         <children xmi:type="notation:Node" xmi:id="_hFqs8OisEfGNfcIvUHsISw" type="2003" element="_hFcDcOisEfGNfcIvUHsISw">
           <children xmi:type="notation:Node" xmi:id="_hFqs8-isEfGNfcIvUHsISw" type="5007"/>
           <children xmi:type="notation:Node" xmi:id="_hFqs9OisEfGNfcIvUHsISw" type="7004">
+            <children xmi:type="notation:Node" xmi:id="_Sr8HsO4lEfGdV5BZOJcJ8g" type="3010" element="_SrGaMO4lEfGdV5BZOJcJ8g">
+              <styles xmi:type="notation:FontStyle" xmi:id="_Sr8Hse4lEfGdV5BZOJcJ8g" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_Sr8Hsu4lEfGdV5BZOJcJ8g"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_Sr8Hs-4lEfGdV5BZOJcJ8g" type="3010" element="_SrGaMu4lEfGdV5BZOJcJ8g">
+              <styles xmi:type="notation:FontStyle" xmi:id="_Sr8HtO4lEfGdV5BZOJcJ8g" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_Sr8Hte4lEfGdV5BZOJcJ8g"/>
+            </children>
             <styles xmi:type="notation:SortingStyle" xmi:id="_hFqs9eisEfGNfcIvUHsISw"/>
             <styles xmi:type="notation:FilteringStyle" xmi:id="_hFqs9uisEfGNfcIvUHsISw"/>
           </children>
           <styles xmi:type="notation:ShapeStyle" xmi:id="_hFqs8eisEfGNfcIvUHsISw" fontName="Segoe UI" bold="true"/>
-          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_hFqs8uisEfGNfcIvUHsISw" x="816" y="487" width="115" height="125"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_hFqs8uisEfGNfcIvUHsISw" x="1080" y="496" width="115" height="125"/>
         </children>
         <children xmi:type="notation:Node" xmi:id="_lZX90OisEfGNfcIvUHsISw" type="2003" element="_lZB_kOisEfGNfcIvUHsISw">
           <children xmi:type="notation:Node" xmi:id="_lZX90-isEfGNfcIvUHsISw" type="5007"/>
           <children xmi:type="notation:Node" xmi:id="_lZX91OisEfGNfcIvUHsISw" type="7004">
+            <children xmi:type="notation:Node" xmi:id="_RxM9wO4lEfGdV5BZOJcJ8g" type="3010" element="_RwGKgO4lEfGdV5BZOJcJ8g">
+              <styles xmi:type="notation:FontStyle" xmi:id="_RxM9we4lEfGdV5BZOJcJ8g" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_RxM9wu4lEfGdV5BZOJcJ8g"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_RxM9w-4lEfGdV5BZOJcJ8g" type="3010" element="_RwGKgu4lEfGdV5BZOJcJ8g">
+              <styles xmi:type="notation:FontStyle" xmi:id="_RxM9xO4lEfGdV5BZOJcJ8g" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_RxM9xe4lEfGdV5BZOJcJ8g"/>
+            </children>
             <styles xmi:type="notation:SortingStyle" xmi:id="_lZX91eisEfGNfcIvUHsISw"/>
             <styles xmi:type="notation:FilteringStyle" xmi:id="_lZX91uisEfGNfcIvUHsISw"/>
           </children>
           <styles xmi:type="notation:ShapeStyle" xmi:id="_lZX90eisEfGNfcIvUHsISw" fontName="Segoe UI" bold="true"/>
-          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_lZX90uisEfGNfcIvUHsISw" x="678" y="486" width="113" height="128"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_lZX90uisEfGNfcIvUHsISw" x="960" y="495" width="113" height="128"/>
         </children>
         <children xmi:type="notation:Node" xmi:id="_navYoOisEfGNfcIvUHsISw" type="2003" element="_naYzUOisEfGNfcIvUHsISw">
           <children xmi:type="notation:Node" xmi:id="_navYo-isEfGNfcIvUHsISw" type="5007"/>
           <children xmi:type="notation:Node" xmi:id="_navYpOisEfGNfcIvUHsISw" type="7004">
+            <children xmi:type="notation:Node" xmi:id="_l_eQYOizEfGNfcIvUHsISw" type="3010" element="_l_OYsOizEfGNfcIvUHsISw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_l_eQYeizEfGNfcIvUHsISw" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_l_eQYuizEfGNfcIvUHsISw"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_p0PicOizEfGNfcIvUHsISw" type="3010" element="_pz4WEeizEfGNfcIvUHsISw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_p0PiceizEfGNfcIvUHsISw" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_p0PicuizEfGNfcIvUHsISw"/>
+            </children>
             <styles xmi:type="notation:SortingStyle" xmi:id="_navYpeisEfGNfcIvUHsISw"/>
             <styles xmi:type="notation:FilteringStyle" xmi:id="_navYpuisEfGNfcIvUHsISw"/>
           </children>
           <styles xmi:type="notation:ShapeStyle" xmi:id="_navYoeisEfGNfcIvUHsISw" fontName="Segoe UI" bold="true"/>
-          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_navYouisEfGNfcIvUHsISw" x="293" y="544" width="103" height="121"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_navYouisEfGNfcIvUHsISw" x="390" y="561" width="123" height="126"/>
         </children>
         <children xmi:type="notation:Node" xmi:id="_u33RgOisEfGNfcIvUHsISw" type="2003" element="_u3lksOisEfGNfcIvUHsISw">
           <children xmi:type="notation:Node" xmi:id="_u33Rg-isEfGNfcIvUHsISw" type="5007"/>
           <children xmi:type="notation:Node" xmi:id="_u33RhOisEfGNfcIvUHsISw" type="7004">
+            <children xmi:type="notation:Node" xmi:id="_39nOcO4lEfGdV5BZOJcJ8g" type="3010" element="_38dX4O4lEfGdV5BZOJcJ8g">
+              <styles xmi:type="notation:FontStyle" xmi:id="_39nOce4lEfGdV5BZOJcJ8g" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_39nOcu4lEfGdV5BZOJcJ8g"/>
+            </children>
             <styles xmi:type="notation:SortingStyle" xmi:id="_u33RheisEfGNfcIvUHsISw"/>
             <styles xmi:type="notation:FilteringStyle" xmi:id="_u33RhuisEfGNfcIvUHsISw"/>
           </children>
           <styles xmi:type="notation:ShapeStyle" xmi:id="_u33RgeisEfGNfcIvUHsISw" fontName="Segoe UI" bold="true"/>
-          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_u33RguisEfGNfcIvUHsISw" x="426" y="798" width="91" height="119"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_u33RguisEfGNfcIvUHsISw" x="582" y="564" width="91" height="119"/>
         </children>
         <children xmi:type="notation:Node" xmi:id="_wojMAOisEfGNfcIvUHsISw" type="2003" element="_woL_oOisEfGNfcIvUHsISw">
           <children xmi:type="notation:Node" xmi:id="_wojMA-isEfGNfcIvUHsISw" type="5007"/>
           <children xmi:type="notation:Node" xmi:id="_wojMBOisEfGNfcIvUHsISw" type="7004">
+            <children xmi:type="notation:Node" xmi:id="_CzYeIO4mEfGdV5BZOJcJ8g" type="3010" element="_CyaNwO4mEfGdV5BZOJcJ8g">
+              <styles xmi:type="notation:FontStyle" xmi:id="_CzYeIe4mEfGdV5BZOJcJ8g" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_CzYeIu4mEfGdV5BZOJcJ8g"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_CzYeI-4mEfGdV5BZOJcJ8g" type="3010" element="_CyaNwu4mEfGdV5BZOJcJ8g">
+              <styles xmi:type="notation:FontStyle" xmi:id="_CzYeJO4mEfGdV5BZOJcJ8g" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_CzYeJe4mEfGdV5BZOJcJ8g"/>
+            </children>
             <styles xmi:type="notation:SortingStyle" xmi:id="_wojMBeisEfGNfcIvUHsISw"/>
             <styles xmi:type="notation:FilteringStyle" xmi:id="_wojMBuisEfGNfcIvUHsISw"/>
           </children>
           <styles xmi:type="notation:ShapeStyle" xmi:id="_wojMAeisEfGNfcIvUHsISw" fontName="Segoe UI" bold="true"/>
-          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_wojMAuisEfGNfcIvUHsISw" x="1098" y="494" width="116" height="120"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_wojMAuisEfGNfcIvUHsISw" x="1332" y="494" width="116" height="129"/>
         </children>
         <children xmi:type="notation:Node" xmi:id="_zEcmsOisEfGNfcIvUHsISw" type="2003" element="_zEBI4OisEfGNfcIvUHsISw">
           <children xmi:type="notation:Node" xmi:id="_zEcms-isEfGNfcIvUHsISw" type="5007"/>
@@ -743,7 +835,7 @@
             <styles xmi:type="notation:FilteringStyle" xmi:id="_zEcmtuisEfGNfcIvUHsISw"/>
           </children>
           <styles xmi:type="notation:ShapeStyle" xmi:id="_zEcmseisEfGNfcIvUHsISw" fontName="Segoe UI" bold="true"/>
-          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_zEcmsuisEfGNfcIvUHsISw" x="1248" y="496" width="104" height="116"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_zEcmsuisEfGNfcIvUHsISw" x="1452" y="496" width="104" height="127"/>
         </children>
         <children xmi:type="notation:Node" xmi:id="_gXHIYOitEfGNfcIvUHsISw" type="2003" element="_gWuG0OitEfGNfcIvUHsISw">
           <children xmi:type="notation:Node" xmi:id="_gXHIY-itEfGNfcIvUHsISw" type="5007"/>
@@ -757,165 +849,335 @@
         <children xmi:type="notation:Node" xmi:id="_lyB48OitEfGNfcIvUHsISw" type="2003" element="_lxj-4OitEfGNfcIvUHsISw">
           <children xmi:type="notation:Node" xmi:id="_lyB48-itEfGNfcIvUHsISw" type="5007"/>
           <children xmi:type="notation:Node" xmi:id="_lyB49OitEfGNfcIvUHsISw" type="7004">
+            <children xmi:type="notation:Node" xmi:id="_WcOX4O4kEfGdV5BZOJcJ8g" type="3010" element="_Wbq-QO4kEfGdV5BZOJcJ8g">
+              <styles xmi:type="notation:FontStyle" xmi:id="_WcOX4e4kEfGdV5BZOJcJ8g" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_WcOX4u4kEfGdV5BZOJcJ8g"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_WcOX4-4kEfGdV5BZOJcJ8g" type="3010" element="_Wbq-Qu4kEfGdV5BZOJcJ8g">
+              <styles xmi:type="notation:FontStyle" xmi:id="_WcOX5O4kEfGdV5BZOJcJ8g" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_WcOX5e4kEfGdV5BZOJcJ8g"/>
+            </children>
             <styles xmi:type="notation:SortingStyle" xmi:id="_lyB49eitEfGNfcIvUHsISw"/>
             <styles xmi:type="notation:FilteringStyle" xmi:id="_lyB49uitEfGNfcIvUHsISw"/>
           </children>
           <styles xmi:type="notation:ShapeStyle" xmi:id="_lyB48eitEfGNfcIvUHsISw" fontName="Segoe UI" bold="true"/>
-          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_lyB48uitEfGNfcIvUHsISw" x="153" y="336" width="122" height="132"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_lyB48uitEfGNfcIvUHsISw" x="47" y="234" width="122" height="132"/>
         </children>
         <children xmi:type="notation:Node" xmi:id="_p59XoOitEfGNfcIvUHsISw" type="2003" element="_p5h50OitEfGNfcIvUHsISw">
           <children xmi:type="notation:Node" xmi:id="_p59Xo-itEfGNfcIvUHsISw" type="5007"/>
           <children xmi:type="notation:Node" xmi:id="_p59XpOitEfGNfcIvUHsISw" type="7004">
+            <children xmi:type="notation:Node" xmi:id="_GSisoO4mEfGdV5BZOJcJ8g" type="3010" element="_GR6agO4mEfGdV5BZOJcJ8g">
+              <styles xmi:type="notation:FontStyle" xmi:id="_GSisoe4mEfGdV5BZOJcJ8g" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_GSisou4mEfGdV5BZOJcJ8g"/>
+            </children>
             <styles xmi:type="notation:SortingStyle" xmi:id="_p59XpeitEfGNfcIvUHsISw"/>
             <styles xmi:type="notation:FilteringStyle" xmi:id="_p59XpuitEfGNfcIvUHsISw"/>
           </children>
           <styles xmi:type="notation:ShapeStyle" xmi:id="_p59XoeitEfGNfcIvUHsISw" fontName="Segoe UI" bold="true"/>
-          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_p59XouitEfGNfcIvUHsISw" x="966" y="264" width="112" height="128"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_p59XouitEfGNfcIvUHsISw" x="1170" y="264" width="112" height="128"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_a-Np0OiwEfGNfcIvUHsISw" type="2003" element="_a9ssUOiwEfGNfcIvUHsISw">
+          <children xmi:type="notation:Node" xmi:id="_a-Pe4OiwEfGNfcIvUHsISw" type="5007"/>
+          <children xmi:type="notation:Node" xmi:id="_a-Pe4eiwEfGNfcIvUHsISw" type="7004">
+            <children xmi:type="notation:Node" xmi:id="_rNbV-O4kEfGdV5BZOJcJ8g" type="3010" element="_rMuyYO4kEfGdV5BZOJcJ8g">
+              <styles xmi:type="notation:FontStyle" xmi:id="_rNbV-e4kEfGdV5BZOJcJ8g" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_rNbV-u4kEfGdV5BZOJcJ8g"/>
+            </children>
+            <styles xmi:type="notation:SortingStyle" xmi:id="_a-Pe4uiwEfGNfcIvUHsISw"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_a-Pe4-iwEfGNfcIvUHsISw"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_a-Np0eiwEfGNfcIvUHsISw" fontName="Segoe UI" bold="true"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_a-Np0uiwEfGNfcIvUHsISw" x="516" y="330" width="120" height="128"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_p22foOi1EfGNfcIvUHsISw" type="2003" element="_p2QpwOi1EfGNfcIvUHsISw">
+          <children xmi:type="notation:Node" xmi:id="_p22fo-i1EfGNfcIvUHsISw" type="5007"/>
+          <children xmi:type="notation:Node" xmi:id="_p22fpOi1EfGNfcIvUHsISw" type="7004">
+            <children xmi:type="notation:Node" xmi:id="_kcFlAO4kEfGdV5BZOJcJ8g" type="3010" element="_kbrVUO4kEfGdV5BZOJcJ8g">
+              <styles xmi:type="notation:FontStyle" xmi:id="_kcFlAe4kEfGdV5BZOJcJ8g" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_kcFlAu4kEfGdV5BZOJcJ8g"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_Bul1wO4lEfGdV5BZOJcJ8g" type="3010" element="_kbrVUu4kEfGdV5BZOJcJ8g">
+              <styles xmi:type="notation:FontStyle" xmi:id="_Bul1we4lEfGdV5BZOJcJ8g" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_Bul1wu4lEfGdV5BZOJcJ8g"/>
+            </children>
+            <styles xmi:type="notation:SortingStyle" xmi:id="_p22fpei1EfGNfcIvUHsISw"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_p22fpui1EfGNfcIvUHsISw"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_p22foei1EfGNfcIvUHsISw" fontName="Segoe UI" bold="true"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_p22foui1EfGNfcIvUHsISw" x="743" y="336" width="120" height="116"/>
         </children>
         <styles xmi:type="notation:DiagramStyle" xmi:id="__QMAROirEfGNfcIvUHsISw"/>
-        <edges xmi:type="notation:Edge" xmi:id="_vuYNUOitEfGNfcIvUHsISw" type="4001" element="_vt8vgOitEfGNfcIvUHsISw" source="_lyB48OitEfGNfcIvUHsISw" target="_MHGBQOisEfGNfcIvUHsISw">
-          <children xmi:type="notation:Node" xmi:id="_vuYNVOitEfGNfcIvUHsISw" type="6001">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_vuYNVeitEfGNfcIvUHsISw" x="66" y="58"/>
+        <edges xmi:type="notation:Edge" xmi:id="_Yb9vYOiwEfGNfcIvUHsISw" type="4001" element="_YbfOUOiwEfGNfcIvUHsISw" source="_gXHIYOitEfGNfcIvUHsISw" target="_lyB48OitEfGNfcIvUHsISw">
+          <children xmi:type="notation:Node" xmi:id="_Yb9vZOiwEfGNfcIvUHsISw" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Yb9vZeiwEfGNfcIvUHsISw" x="-4" y="9"/>
           </children>
-          <children xmi:type="notation:Node" xmi:id="_vuYNVuitEfGNfcIvUHsISw" type="6002">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_vuYNV-itEfGNfcIvUHsISw" x="101" y="25"/>
+          <children xmi:type="notation:Node" xmi:id="_Yb9vZuiwEfGNfcIvUHsISw" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Yb9vZ-iwEfGNfcIvUHsISw" x="5" y="-7"/>
           </children>
-          <children xmi:type="notation:Node" xmi:id="_vuZbcOitEfGNfcIvUHsISw" type="6003">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_vuZbceitEfGNfcIvUHsISw"/>
+          <children xmi:type="notation:Node" xmi:id="_Yb9vaOiwEfGNfcIvUHsISw" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Yb9vaeiwEfGNfcIvUHsISw" x="4" y="-9"/>
           </children>
-          <styles xmi:type="notation:ConnectorStyle" xmi:id="_vuYNUeitEfGNfcIvUHsISw"/>
-          <styles xmi:type="notation:FontStyle" xmi:id="_vuYNUuitEfGNfcIvUHsISw" fontName="Segoe UI" fontHeight="8"/>
-          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_vuYNU-itEfGNfcIvUHsISw" points="[-11, 5, 93, -79]$[-104, 48, 0, -36]$[-104, 80, 0, -4]"/>
-          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_vuZbcuitEfGNfcIvUHsISw" id="(0.23333333333333334,0.9615384615384616)"/>
-          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_vuZbc-itEfGNfcIvUHsISw" id="(0.5210084033613446,0.032)"/>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_Yb9vYeiwEfGNfcIvUHsISw"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_Yb9vYuiwEfGNfcIvUHsISw" fontName="Segoe UI" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_Yb9vY-iwEfGNfcIvUHsISw" points="[0, 0, 331, -186]$[-331, 186, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Yb-9gOiwEfGNfcIvUHsISw" id="(0.0,0.27692307692307694)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Yb-9geiwEfGNfcIvUHsISw" id="(1.0,0.23076923076923078)"/>
         </edges>
-        <edges xmi:type="notation:Edge" xmi:id="_44t18OitEfGNfcIvUHsISw" type="4001" element="_44LqeOitEfGNfcIvUHsISw" source="_lyB48OitEfGNfcIvUHsISw" target="_PY8MgOisEfGNfcIvUHsISw">
-          <children xmi:type="notation:Node" xmi:id="_44t19OitEfGNfcIvUHsISw" type="6001">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_44t19eitEfGNfcIvUHsISw" y="-10"/>
+        <edges xmi:type="notation:Edge" xmi:id="_ZP9_MOiwEfGNfcIvUHsISw" type="4001" element="_ZPfeOOiwEfGNfcIvUHsISw" source="_gXHIYOitEfGNfcIvUHsISw" target="_p59XoOitEfGNfcIvUHsISw">
+          <children xmi:type="notation:Node" xmi:id="_ZP9_NOiwEfGNfcIvUHsISw" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ZP9_NeiwEfGNfcIvUHsISw" x="-69" y="-11"/>
           </children>
-          <children xmi:type="notation:Node" xmi:id="_44t19uitEfGNfcIvUHsISw" type="6002">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_44t19-itEfGNfcIvUHsISw" y="10"/>
+          <children xmi:type="notation:Node" xmi:id="_ZP9_NuiwEfGNfcIvUHsISw" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ZP9_N-iwEfGNfcIvUHsISw" x="-20" y="10"/>
           </children>
-          <children xmi:type="notation:Node" xmi:id="_44t1-OitEfGNfcIvUHsISw" type="6003">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_44t1-eitEfGNfcIvUHsISw" y="10"/>
+          <children xmi:type="notation:Node" xmi:id="_ZP9_OOiwEfGNfcIvUHsISw" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ZP9_OeiwEfGNfcIvUHsISw" x="-28" y="2"/>
           </children>
-          <styles xmi:type="notation:ConnectorStyle" xmi:id="_44t18eitEfGNfcIvUHsISw"/>
-          <styles xmi:type="notation:FontStyle" xmi:id="_44t18uitEfGNfcIvUHsISw" fontName="Segoe UI" fontHeight="8"/>
-          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_44t18-itEfGNfcIvUHsISw" points="[0, 0, 0, -76]$[0, 76, 0, 0]"/>
-          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_44t1-uitEfGNfcIvUHsISw" id="(0.5166666666666667,1.0)"/>
-          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_44t1--itEfGNfcIvUHsISw" id="(0.4336283185840708,0.0)"/>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_ZP9_MeiwEfGNfcIvUHsISw"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_ZP9_MuiwEfGNfcIvUHsISw" fontName="Segoe UI" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_ZP9_M-iwEfGNfcIvUHsISw" points="[0, 0, -549, -193]$[307, 49, -242, -144]$[549, 193, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ZP9_OuiwEfGNfcIvUHsISw" id="(1.0,0.5)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ZP9_O-iwEfGNfcIvUHsISw" id="(0.0,0.2857142857142857)"/>
         </edges>
-        <edges xmi:type="notation:Edge" xmi:id="_5j0BYOitEfGNfcIvUHsISw" type="4001" element="_5jM9d-itEfGNfcIvUHsISw" source="_lyB48OitEfGNfcIvUHsISw" target="_navYoOisEfGNfcIvUHsISw">
-          <children xmi:type="notation:Node" xmi:id="_5j0BZOitEfGNfcIvUHsISw" type="6001">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_5j0BZeitEfGNfcIvUHsISw" x="-5" y="-8"/>
+        <edges xmi:type="notation:Edge" xmi:id="_gcw9EOiwEfGNfcIvUHsISw" type="4001" element="_gcJSTuiwEfGNfcIvUHsISw" source="_gXHIYOitEfGNfcIvUHsISw" target="_a-Np0OiwEfGNfcIvUHsISw">
+          <children xmi:type="notation:Node" xmi:id="_gcyLMOiwEfGNfcIvUHsISw" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_gcyLMeiwEfGNfcIvUHsISw" x="-8" y="-5"/>
           </children>
-          <children xmi:type="notation:Node" xmi:id="_5j0BZuitEfGNfcIvUHsISw" type="6002">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_5j0BZ-itEfGNfcIvUHsISw" x="5" y="8"/>
+          <children xmi:type="notation:Node" xmi:id="_gcyLMuiwEfGNfcIvUHsISw" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_gcyLM-iwEfGNfcIvUHsISw" y="7"/>
           </children>
-          <children xmi:type="notation:Node" xmi:id="_5j0BaOitEfGNfcIvUHsISw" type="6003">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_5j0BaeitEfGNfcIvUHsISw" x="10"/>
+          <children xmi:type="notation:Node" xmi:id="_gcyLNOiwEfGNfcIvUHsISw" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_gcyLNeiwEfGNfcIvUHsISw" x="3" y="6"/>
           </children>
-          <styles xmi:type="notation:ConnectorStyle" xmi:id="_5j0BYeitEfGNfcIvUHsISw"/>
-          <styles xmi:type="notation:FontStyle" xmi:id="_5j0BYuitEfGNfcIvUHsISw" fontName="Segoe UI" fontHeight="8"/>
-          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_5j0BY-itEfGNfcIvUHsISw" points="[3, 2, -80, -78]$[83, 52, 0, -28]$[83, 80, 0, 0]"/>
-          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_5j0BauitEfGNfcIvUHsISw" id="(0.9,0.9846153846153847)"/>
-          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_5j0Ba-itEfGNfcIvUHsISw" id="(0.504950495049505,0.0)"/>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_gcw9EeiwEfGNfcIvUHsISw"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_gcw9EuiwEfGNfcIvUHsISw" fontName="Segoe UI" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_gcw9E-iwEfGNfcIvUHsISw" points="[-1, 4, 2, -158]$[-3, 162, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_gcyLNuiwEfGNfcIvUHsISw" id="(0.8048780487804879,0.9692307692307692)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_gcyLN-iwEfGNfcIvUHsISw" id="(0.6610169491525424,0.0)"/>
         </edges>
-        <edges xmi:type="notation:Edge" xmi:id="_FH9aAOiuEfGNfcIvUHsISw" type="4001" element="_FHb1qOiuEfGNfcIvUHsISw" source="_gXHIYOitEfGNfcIvUHsISw" target="_BonQMOisEfGNfcIvUHsISw">
-          <children xmi:type="notation:Node" xmi:id="_FH9aBOiuEfGNfcIvUHsISw" type="6001">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_FH9aBeiuEfGNfcIvUHsISw" x="-6" y="-7"/>
+        <edges xmi:type="notation:Edge" xmi:id="_JdgaIOi1EfGNfcIvUHsISw" type="4001" element="_JdEVIOi1EfGNfcIvUHsISw" source="_MHGBQOisEfGNfcIvUHsISw" target="_BonQMOisEfGNfcIvUHsISw">
+          <children xmi:type="notation:Node" xmi:id="_JdgaJOi1EfGNfcIvUHsISw" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_JdgaJei1EfGNfcIvUHsISw" x="-5" y="-11"/>
           </children>
-          <children xmi:type="notation:Node" xmi:id="_FH9aBuiuEfGNfcIvUHsISw" type="6002">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_FH9aB-iuEfGNfcIvUHsISw" x="3" y="11"/>
+          <children xmi:type="notation:Node" xmi:id="_JdgaJui1EfGNfcIvUHsISw" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_JdgaJ-i1EfGNfcIvUHsISw" x="1" y="5"/>
           </children>
-          <children xmi:type="notation:Node" xmi:id="_FH9aCOiuEfGNfcIvUHsISw" type="6003">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_FH9aCeiuEfGNfcIvUHsISw" x="3" y="9"/>
+          <children xmi:type="notation:Node" xmi:id="_JdgaKOi1EfGNfcIvUHsISw" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_JdgaKei1EfGNfcIvUHsISw" x="1" y="5"/>
           </children>
-          <styles xmi:type="notation:ConnectorStyle" xmi:id="_FH9aAeiuEfGNfcIvUHsISw"/>
-          <styles xmi:type="notation:FontStyle" xmi:id="_FH9aAuiuEfGNfcIvUHsISw" fontName="Segoe UI" fontHeight="8"/>
-          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_FH9aA-iuEfGNfcIvUHsISw" points="[0, 0, 1, -164]$[-1, 164, 0, 0]"/>
-          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_FH9aCuiuEfGNfcIvUHsISw" id="(0.2764227642276423,1.0)"/>
-          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_FH9aC-iuEfGNfcIvUHsISw" id="(0.3813559322033898,0.0)"/>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_JdgaIei1EfGNfcIvUHsISw"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_JdgaIui1EfGNfcIvUHsISw" fontName="Segoe UI" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_JdgaI-i1EfGNfcIvUHsISw" points="[0, 0, -158, 77]$[151, -72, -7, 5]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_JdgaKui1EfGNfcIvUHsISw" id="(0.25210084033613445,0.0)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_JdgaK-i1EfGNfcIvUHsISw" id="(0.2711864406779661,0.8580645161290322)"/>
         </edges>
-        <edges xmi:type="notation:Edge" xmi:id="_YsES0OiuEfGNfcIvUHsISw" type="4001" element="_YroOFuiuEfGNfcIvUHsISw" source="_p59XoOitEfGNfcIvUHsISw" target="_lZX90OisEfGNfcIvUHsISw">
-          <children xmi:type="notation:Node" xmi:id="_YsES1OiuEfGNfcIvUHsISw" type="6001">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_YsES1eiuEfGNfcIvUHsISw" x="-4" y="10"/>
+        <edges xmi:type="notation:Edge" xmi:id="_KAWoQOi1EfGNfcIvUHsISw" type="4001" element="_J_4HIOi1EfGNfcIvUHsISw" source="_PY8MgOisEfGNfcIvUHsISw" target="_BonQMOisEfGNfcIvUHsISw">
+          <children xmi:type="notation:Node" xmi:id="_KAWoROi1EfGNfcIvUHsISw" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_KAWoRei1EfGNfcIvUHsISw" x="3" y="-12"/>
           </children>
-          <children xmi:type="notation:Node" xmi:id="_YsES1uiuEfGNfcIvUHsISw" type="6002">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_YsES1-iuEfGNfcIvUHsISw" x="2" y="-10"/>
+          <children xmi:type="notation:Node" xmi:id="_KAWoRui1EfGNfcIvUHsISw" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_KAWoR-i1EfGNfcIvUHsISw" x="-1" y="6"/>
           </children>
-          <children xmi:type="notation:Node" xmi:id="_YsES2OiuEfGNfcIvUHsISw" type="6003">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_YsES2eiuEfGNfcIvUHsISw" x="7" y="1"/>
+          <children xmi:type="notation:Node" xmi:id="_KAWoSOi1EfGNfcIvUHsISw" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_KAWoSei1EfGNfcIvUHsISw" x="-4" y="6"/>
           </children>
-          <styles xmi:type="notation:ConnectorStyle" xmi:id="_YsES0eiuEfGNfcIvUHsISw"/>
-          <styles xmi:type="notation:FontStyle" xmi:id="_YsES0uiuEfGNfcIvUHsISw" fontName="Segoe UI" fontHeight="8"/>
-          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_YsES0-iuEfGNfcIvUHsISw" points="[0, 0, 240, -150]$[-186, 52, 54, -98]$[-240, 150, 0, 0]"/>
-          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_YsES2uiuEfGNfcIvUHsISw" id="(0.0,0.5714285714285714)"/>
-          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_YsES2-iuEfGNfcIvUHsISw" id="(0.43243243243243246,0.0)"/>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_KAWoQei1EfGNfcIvUHsISw"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_KAWoQui1EfGNfcIvUHsISw" fontName="Segoe UI" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_KAWoQ-i1EfGNfcIvUHsISw" points="[11, -26, -34, 73]$[45, -99, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_KAWoSui1EfGNfcIvUHsISw" id="(0.37168141592920356,0.20967741935483872)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_KAWoS-i1EfGNfcIvUHsISw" id="(0.5,0.8903225806451613)"/>
         </edges>
-        <edges xmi:type="notation:Edge" xmi:id="_ZqseWOiuEfGNfcIvUHsISw" type="4001" element="_ZqRniOiuEfGNfcIvUHsISw" source="_p59XoOitEfGNfcIvUHsISw" target="_hFqs8OisEfGNfcIvUHsISw">
-          <children xmi:type="notation:Node" xmi:id="_ZqseXOiuEfGNfcIvUHsISw" type="6001">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ZqseXeiuEfGNfcIvUHsISw" x="-3" y="9"/>
+        <edges xmi:type="notation:Edge" xmi:id="_KcwQsOi1EfGNfcIvUHsISw" type="4001" element="_KcUyz-i1EfGNfcIvUHsISw" source="_navYoOisEfGNfcIvUHsISw" target="_BonQMOisEfGNfcIvUHsISw">
+          <children xmi:type="notation:Node" xmi:id="_KcwQtOi1EfGNfcIvUHsISw" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_KcwQtei1EfGNfcIvUHsISw" x="8" y="-11"/>
           </children>
-          <children xmi:type="notation:Node" xmi:id="_ZqseXuiuEfGNfcIvUHsISw" type="6002">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ZqseX-iuEfGNfcIvUHsISw" x="3" y="-9"/>
+          <children xmi:type="notation:Node" xmi:id="_KcwQtui1EfGNfcIvUHsISw" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_KcwQt-i1EfGNfcIvUHsISw" x="-3" y="8"/>
           </children>
-          <children xmi:type="notation:Node" xmi:id="_ZqseYOiuEfGNfcIvUHsISw" type="6003">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ZqseYeiuEfGNfcIvUHsISw" x="10"/>
+          <children xmi:type="notation:Node" xmi:id="_KcwQuOi1EfGNfcIvUHsISw" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_KcwQuei1EfGNfcIvUHsISw" x="-2" y="8"/>
           </children>
-          <styles xmi:type="notation:ConnectorStyle" xmi:id="_ZqseWeiuEfGNfcIvUHsISw"/>
-          <styles xmi:type="notation:FontStyle" xmi:id="_ZqseWuiuEfGNfcIvUHsISw" fontName="Segoe UI" fontHeight="8"/>
-          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_ZqseW-iuEfGNfcIvUHsISw" points="[0, 0, 126, -97]$[-114, 42, 12, -55]$[-114, 97, 12, 0]"/>
-          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ZqseYuiuEfGNfcIvUHsISw" id="(0.16363636363636364,1.0)"/>
-          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ZqseY-iuEfGNfcIvUHsISw" id="(0.37168141592920356,0.0)"/>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_KcwQsei1EfGNfcIvUHsISw"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_KcwQsui1EfGNfcIvUHsISw" fontName="Segoe UI" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_KcwQs-i1EfGNfcIvUHsISw" points="[0, 0, 84, 73]$[-84, -73, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_KcwQuui1EfGNfcIvUHsISw" id="(0.743801652892562,0.0)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_KcwQu-i1EfGNfcIvUHsISw" id="(0.9152542372881356,0.8903225806451613)"/>
         </edges>
-        <edges xmi:type="notation:Edge" xmi:id="_a79R0OiuEfGNfcIvUHsISw" type="4001" element="_a7kQWOiuEfGNfcIvUHsISw" source="_p59XoOitEfGNfcIvUHsISw" target="_wojMAOisEfGNfcIvUHsISw">
-          <children xmi:type="notation:Node" xmi:id="_a79R1OiuEfGNfcIvUHsISw" type="6001">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_a79R1eiuEfGNfcIvUHsISw" x="-13" y="-9"/>
+        <edges xmi:type="notation:Edge" xmi:id="_IinrIO4hEfGdV5BZOJcJ8g" type="4001" element="_Ig6a-O4hEfGdV5BZOJcJ8g" source="_lyB48OitEfGNfcIvUHsISw" target="_BonQMOisEfGNfcIvUHsISw">
+          <children xmi:type="notation:Node" xmi:id="_IiqHYO4hEfGdV5BZOJcJ8g" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_IiqHYe4hEfGdV5BZOJcJ8g" x="-6" y="-8"/>
           </children>
-          <children xmi:type="notation:Node" xmi:id="_a79R1uiuEfGNfcIvUHsISw" type="6002">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_a79R1-iuEfGNfcIvUHsISw" y="8"/>
+          <children xmi:type="notation:Node" xmi:id="_IiqHYu4hEfGdV5BZOJcJ8g" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_IiqHY-4hEfGdV5BZOJcJ8g" x="6" y="8"/>
           </children>
-          <children xmi:type="notation:Node" xmi:id="_a79R2OiuEfGNfcIvUHsISw" type="6003">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_a79R2eiuEfGNfcIvUHsISw" x="5"/>
+          <children xmi:type="notation:Node" xmi:id="_IiqHZO4hEfGdV5BZOJcJ8g" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_IiqHZe4hEfGdV5BZOJcJ8g" x="7" y="7"/>
           </children>
-          <styles xmi:type="notation:ConnectorStyle" xmi:id="_a79R0eiuEfGNfcIvUHsISw"/>
-          <styles xmi:type="notation:FontStyle" xmi:id="_a79R0uiuEfGNfcIvUHsISw" fontName="Segoe UI" fontHeight="8"/>
-          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_a79R0-iuEfGNfcIvUHsISw" points="[-1, 0, -73, -104]$[78, 42, 6, -62]$[78, 104, 6, 0]"/>
-          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_a79R2uiuEfGNfcIvUHsISw" id="(0.8727272727272727,1.0)"/>
-          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_a79R2-iuEfGNfcIvUHsISw" id="(0.3157894736842105,0.0)"/>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_IinrIe4hEfGdV5BZOJcJ8g"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_IinrIu4hEfGdV5BZOJcJ8g" fontName="Segoe UI" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_IinrI-4hEfGdV5BZOJcJ8g" points="[0, 0, -121, -102]$[121, 102, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Iiw1EO4hEfGdV5BZOJcJ8g" id="(1.0,0.6384615384615384)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Iiw1Ee4hEfGdV5BZOJcJ8g" id="(0.0,0.44516129032258067)"/>
         </edges>
-        <edges xmi:type="notation:Edge" xmi:id="_csFysOiuEfGNfcIvUHsISw" type="4001" element="_crbEiOiuEfGNfcIvUHsISw" source="_p59XoOitEfGNfcIvUHsISw" target="_zEcmsOisEfGNfcIvUHsISw">
-          <children xmi:type="notation:Node" xmi:id="_csFytOiuEfGNfcIvUHsISw" type="6001">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_csFyteiuEfGNfcIvUHsISw" x="-4" y="-9"/>
+        <edges xmi:type="notation:Edge" xmi:id="_27TZsO4hEfGdV5BZOJcJ8g" type="4001" element="_254deO4hEfGdV5BZOJcJ8g" source="_lZX90OisEfGNfcIvUHsISw" target="_p59XoOitEfGNfcIvUHsISw">
+          <children xmi:type="notation:Node" xmi:id="_27TZtO4hEfGdV5BZOJcJ8g" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_27TZte4hEfGdV5BZOJcJ8g" x="1" y="-11"/>
           </children>
-          <children xmi:type="notation:Node" xmi:id="_csFytuiuEfGNfcIvUHsISw" type="6002">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_csFyt-iuEfGNfcIvUHsISw" x="21" y="8"/>
+          <children xmi:type="notation:Node" xmi:id="_27TZtu4hEfGdV5BZOJcJ8g" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_27TZt-4hEfGdV5BZOJcJ8g" x="-1" y="9"/>
           </children>
-          <children xmi:type="notation:Node" xmi:id="_csFyuOiuEfGNfcIvUHsISw" type="6003">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_csFyueiuEfGNfcIvUHsISw" x="27" y="2"/>
+          <children xmi:type="notation:Node" xmi:id="_27TZuO4hEfGdV5BZOJcJ8g" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_27TZue4hEfGdV5BZOJcJ8g" x="-1" y="9"/>
           </children>
-          <styles xmi:type="notation:ConnectorStyle" xmi:id="_csFyseiuEfGNfcIvUHsISw"/>
-          <styles xmi:type="notation:FontStyle" xmi:id="_csFysuiuEfGNfcIvUHsISw" fontName="Segoe UI" fontHeight="8"/>
-          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_csFys-iuEfGNfcIvUHsISw" points="[0, 0, -172, -270]$[185, 79, 13, -191]$[185, 178, 13, -92]"/>
-          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_csFyuuiuEfGNfcIvUHsISw" id="(1.0,0.42857142857142855)"/>
-          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_csFyu-iuEfGNfcIvUHsISw" id="(0.0,0.8070175438596491)"/>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_27TZse4hEfGdV5BZOJcJ8g"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_27TZsu4hEfGdV5BZOJcJ8g" fontName="Segoe UI" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_27TZs-4hEfGdV5BZOJcJ8g" points="[0, 0, -198, 129]$[198, -129, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_27TZuu4hEfGdV5BZOJcJ8g" id="(0.10810810810810811,0.0)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_27TZu-4hEfGdV5BZOJcJ8g" id="(0.0,0.8095238095238095)"/>
         </edges>
-        <edges xmi:type="notation:Edge" xmi:id="_eJYQGOiuEfGNfcIvUHsISw" type="4001" element="_eI350OiuEfGNfcIvUHsISw" source="_p59XoOitEfGNfcIvUHsISw" target="_ElIEoOisEfGNfcIvUHsISw">
-          <children xmi:type="notation:Node" xmi:id="_eJYQHOiuEfGNfcIvUHsISw" type="6001">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_eJYQHeiuEfGNfcIvUHsISw" y="-10"/>
+        <edges xmi:type="notation:Edge" xmi:id="_3vnykO4hEfGdV5BZOJcJ8g" type="4001" element="_3t0cAO4hEfGdV5BZOJcJ8g" source="_hFqs8OisEfGNfcIvUHsISw" target="_p59XoOitEfGNfcIvUHsISw">
+          <children xmi:type="notation:Node" xmi:id="_3vpAsO4hEfGdV5BZOJcJ8g" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_3vpAse4hEfGdV5BZOJcJ8g" x="3" y="-11"/>
           </children>
-          <children xmi:type="notation:Node" xmi:id="_eJYQHuiuEfGNfcIvUHsISw" type="6002">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_eJYQH-iuEfGNfcIvUHsISw" y="10"/>
+          <children xmi:type="notation:Node" xmi:id="_3vpAsu4hEfGdV5BZOJcJ8g" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_3vpAs-4hEfGdV5BZOJcJ8g" x="-2" y="9"/>
           </children>
-          <children xmi:type="notation:Node" xmi:id="_eJYQIOiuEfGNfcIvUHsISw" type="6003">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_eJYQIeiuEfGNfcIvUHsISw" y="10"/>
+          <children xmi:type="notation:Node" xmi:id="_3vpAtO4hEfGdV5BZOJcJ8g" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_3vpAte4hEfGdV5BZOJcJ8g" x="-1" y="10"/>
           </children>
-          <styles xmi:type="notation:ConnectorStyle" xmi:id="_eJYQGeiuEfGNfcIvUHsISw"/>
-          <styles xmi:type="notation:FontStyle" xmi:id="_eJYQGuiuEfGNfcIvUHsISw" fontName="Segoe UI" fontHeight="8"/>
-          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_eJYQG-iuEfGNfcIvUHsISw" points="[0, 0, -36, -93]$[36, 93, 0, 0]"/>
-          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_eJYQIuiuEfGNfcIvUHsISw" id="(0.43636363636363634,1.0)"/>
-          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_eJYQI-iuEfGNfcIvUHsISw" id="(0.864406779661017,0.0)"/>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_3vnyke4hEfGdV5BZOJcJ8g"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_3vnyku4hEfGdV5BZOJcJ8g" fontName="Segoe UI" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_3vnyk-4hEfGdV5BZOJcJ8g" points="[0, 0, -84, 106]$[84, -106, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_3vpAtu4hEfGdV5BZOJcJ8g" id="(0.3185840707964602,0.0)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_3vpAt-4hEfGdV5BZOJcJ8g" id="(0.2727272727272727,1.0)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_4cyamO4hEfGdV5BZOJcJ8g" type="4001" element="_4bokAO4hEfGdV5BZOJcJ8g" source="_ElIEoOisEfGNfcIvUHsISw" target="_p59XoOitEfGNfcIvUHsISw">
+          <children xmi:type="notation:Node" xmi:id="_4cyanO4hEfGdV5BZOJcJ8g" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_4cyane4hEfGdV5BZOJcJ8g" x="4" y="-9"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_4cyanu4hEfGdV5BZOJcJ8g" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_4cyan-4hEfGdV5BZOJcJ8g" x="-4" y="8"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_4cyaoO4hEfGdV5BZOJcJ8g" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_4cyaoe4hEfGdV5BZOJcJ8g" x="-5" y="9"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_4cyame4hEfGdV5BZOJcJ8g"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_4cyamu4hEfGdV5BZOJcJ8g" fontName="Segoe UI" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_4cyam-4hEfGdV5BZOJcJ8g" points="[0, 0, 43, 104]$[-43, -104, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_4cyaou4hEfGdV5BZOJcJ8g" id="(0.4067796610169492,0.0)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_4cyao-4hEfGdV5BZOJcJ8g" id="(0.37272727272727274,1.0)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_5sBN0O4hEfGdV5BZOJcJ8g" type="4001" element="_5q824O4hEfGdV5BZOJcJ8g" source="_wojMAOisEfGNfcIvUHsISw" target="_p59XoOitEfGNfcIvUHsISw">
+          <children xmi:type="notation:Node" xmi:id="_5sBN1O4hEfGdV5BZOJcJ8g" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_5sBN1e4hEfGdV5BZOJcJ8g" x="1" y="-9"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_5sBN1u4hEfGdV5BZOJcJ8g" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_5sBN1-4hEfGdV5BZOJcJ8g" x="-1" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_5sBN2O4hEfGdV5BZOJcJ8g" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_5sBN2e4hEfGdV5BZOJcJ8g" x="-1" y="9"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_5sBN0e4hEfGdV5BZOJcJ8g"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_5sBN0u4hEfGdV5BZOJcJ8g" fontName="Segoe UI" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_5sBN0-4hEfGdV5BZOJcJ8g" points="[0, 0, 159, 104]$[-159, -104, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_5sBN2u4hEfGdV5BZOJcJ8g" id="(0.5,0.0)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_5sBN2-4hEfGdV5BZOJcJ8g" id="(0.5454545454545454,1.0)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_6NMBMO4hEfGdV5BZOJcJ8g" type="4001" element="_6LrlaO4hEfGdV5BZOJcJ8g" source="_zEcmsOisEfGNfcIvUHsISw" target="_p59XoOitEfGNfcIvUHsISw">
+          <children xmi:type="notation:Node" xmi:id="_6NMoQO4hEfGdV5BZOJcJ8g" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_6NMoQe4hEfGdV5BZOJcJ8g" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_6NMoQu4hEfGdV5BZOJcJ8g" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_6NMoQ-4hEfGdV5BZOJcJ8g" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_6NMoRO4hEfGdV5BZOJcJ8g" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_6NMoRe4hEfGdV5BZOJcJ8g" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_6NMBMe4hEfGdV5BZOJcJ8g"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_6NMBMu4hEfGdV5BZOJcJ8g" fontName="Segoe UI" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_6NMBM-4hEfGdV5BZOJcJ8g" points="[0, 0, 214, 136]$[-214, -136, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_6NMoRu4hEfGdV5BZOJcJ8g" id="(0.4117647058823529,0.0)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_6NMoR-4hEfGdV5BZOJcJ8g" id="(1.0,0.7619047619047619)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_9vhfgO4hEfGdV5BZOJcJ8g" type="4001" element="_9urK_-4hEfGdV5BZOJcJ8g" source="_a-Np0OiwEfGNfcIvUHsISw" target="_u33RgOisEfGNfcIvUHsISw">
+          <children xmi:type="notation:Node" xmi:id="_9vhfhO4hEfGdV5BZOJcJ8g" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_9vhfhe4hEfGdV5BZOJcJ8g" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_9vhfhu4hEfGdV5BZOJcJ8g" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_9vhfh-4hEfGdV5BZOJcJ8g" x="-1" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_9vhfiO4hEfGdV5BZOJcJ8g" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_9vhfie4hEfGdV5BZOJcJ8g" x="-2" y="11"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_9vhfge4hEfGdV5BZOJcJ8g"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_9vhfgu4hEfGdV5BZOJcJ8g" fontName="Segoe UI" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_9vhfg-4hEfGdV5BZOJcJ8g" points="[0, 0, -48, -108]$[48, 108, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_9vhfiu4hEfGdV5BZOJcJ8g" id="(0.4576271186440678,1.0)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_9vhfi-4hEfGdV5BZOJcJ8g" id="(0.4044943820224719,0.0)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_-L8VwO4hEfGdV5BZOJcJ8g" type="4001" element="_-KDfYO4hEfGdV5BZOJcJ8g" source="_a-Np0OiwEfGNfcIvUHsISw" target="_S0gUcOisEfGNfcIvUHsISw">
+          <children xmi:type="notation:Node" xmi:id="_-L8VxO4hEfGdV5BZOJcJ8g" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_-L8Vxe4hEfGdV5BZOJcJ8g" x="3" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_-L8Vxu4hEfGdV5BZOJcJ8g" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_-L8Vx-4hEfGdV5BZOJcJ8g" x="-3" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_-L8VyO4hEfGdV5BZOJcJ8g" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_-L8Vye4hEfGdV5BZOJcJ8g" x="-3" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_-L8Vwe4hEfGdV5BZOJcJ8g"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_-L8Vwu4hEfGdV5BZOJcJ8g" fontName="Segoe UI" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_-L8Vw-4hEfGdV5BZOJcJ8g" points="[0, 0, -147, -130]$[147, 130, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_-L8Vyu4hEfGdV5BZOJcJ8g" id="(1.0,0.8095238095238095)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_-L8Vy-4hEfGdV5BZOJcJ8g" id="(0.3217391304347826,0.0)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_BCg6QO4iEfGdV5BZOJcJ8g" type="4001" element="_BBbVKO4iEfGdV5BZOJcJ8g" source="_u33RgOisEfGNfcIvUHsISw" target="_p22foOi1EfGNfcIvUHsISw">
+          <children xmi:type="notation:Node" xmi:id="_BCg6RO4iEfGdV5BZOJcJ8g" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_BCg6Re4iEfGdV5BZOJcJ8g" x="-98" y="-52"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_BCg6Ru4iEfGdV5BZOJcJ8g" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_BCg6R-4iEfGdV5BZOJcJ8g" x="-1" y="7"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_BCg6SO4iEfGdV5BZOJcJ8g" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_BCg6Se4iEfGdV5BZOJcJ8g" x="1" y="7"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_BCg6Qe4iEfGdV5BZOJcJ8g"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_BCg6Qu4iEfGdV5BZOJcJ8g" fontName="Segoe UI" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_BCg6Q-4iEfGdV5BZOJcJ8g" points="[0, 0, -92, 139]$[92, -139, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_BCg6Su4iEfGdV5BZOJcJ8g" id="(1.0,0.21367521367521367)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_BCg6S-4iEfGdV5BZOJcJ8g" id="(0.1694915254237288,1.0)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_BgyxsO4iEfGdV5BZOJcJ8g" type="4001" element="_Bfg_WO4iEfGdV5BZOJcJ8g" source="_S0gUcOisEfGNfcIvUHsISw" target="_p22foOi1EfGNfcIvUHsISw">
+          <children xmi:type="notation:Node" xmi:id="_BgyxtO4iEfGdV5BZOJcJ8g" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Bgyxte4iEfGdV5BZOJcJ8g" x="-1" y="-7"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_Bgyxtu4iEfGdV5BZOJcJ8g" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Bgyxt-4iEfGdV5BZOJcJ8g" x="3" y="7"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_BgyxuO4iEfGdV5BZOJcJ8g" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Bgyxue4iEfGdV5BZOJcJ8g" x="2" y="9"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_Bgyxse4iEfGdV5BZOJcJ8g"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_Bgyxsu4iEfGdV5BZOJcJ8g" fontName="Segoe UI" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_Bgyxs-4iEfGdV5BZOJcJ8g" points="[0, 0, 24, 112]$[-24, -112, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Bgyxuu4iEfGdV5BZOJcJ8g" id="(0.8434782608695652,0.0)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Bgyxu-4iEfGdV5BZOJcJ8g" id="(0.6271186440677966,1.0)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_JUewcO4iEfGdV5BZOJcJ8g" type="4001" element="_JSbiGO4iEfGdV5BZOJcJ8g" source="_a-Np0OiwEfGNfcIvUHsISw" target="_p22foOi1EfGNfcIvUHsISw">
+          <children xmi:type="notation:Node" xmi:id="_JUewdO4iEfGdV5BZOJcJ8g" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_JUewde4iEfGdV5BZOJcJ8g" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_JUewdu4iEfGdV5BZOJcJ8g" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_JUewd-4iEfGdV5BZOJcJ8g" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_JUeweO4iEfGdV5BZOJcJ8g" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_JUewee4iEfGdV5BZOJcJ8g" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_JUewce4iEfGdV5BZOJcJ8g"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_JUewcu4iEfGdV5BZOJcJ8g" fontName="Segoe UI" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_JUewc-4iEfGdV5BZOJcJ8g" points="[0, 0, -109, 0]$[109, 0, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_JUeweu4iEfGdV5BZOJcJ8g" id="(1.0,0.5)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_JUewe-4iEfGdV5BZOJcJ8g" id="(0.0,0.5)"/>
         </edges>
       </data>
     </ownedAnnotationEntries>
@@ -959,7 +1221,7 @@
       </ownedStyle>
       <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@nodeMappings[name='CD_BrokenAssociation']"/>
     </ownedDiagramElements>
-    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_BoR5AOisEfGNfcIvUHsISw" name="ECU" tooltipText="NewModel::ECU" incomingEdges="_FHb1qOiuEfGNfcIvUHsISw" width="12" height="10">
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_BoR5AOisEfGNfcIvUHsISw" name="Moteur ECU" tooltipText="NewModel::Moteur ECU" incomingEdges="_JdEVIOi1EfGNfcIvUHsISw _J_4HIOi1EfGNfcIvUHsISw _KcUyz-i1EfGNfcIvUHsISw _Ig6a-O4hEfGdV5BZOJcJ8g" width="12" height="10">
       <target xmi:type="uml:Class" href="model.uml#_Ap0ssOisEfGNfcIvUHsISw"/>
       <semanticElements xmi:type="uml:Class" href="model.uml#_Ap0ssOisEfGNfcIvUHsISw"/>
       <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
@@ -970,8 +1232,40 @@
         <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_Class']/@style"/>
       </ownedStyle>
       <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_Class']"/>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_8dTNMO4iEfGdV5BZOJcJ8g" name="calculateTemperature()">
+        <target xmi:type="uml:Operation" href="model.uml#_5olp4O4iEfGdV5BZOJcJ8g"/>
+        <semanticElements xmi:type="uml:Operation" href="model.uml#_5olp4O4iEfGdV5BZOJcJ8g"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_8dTNMe4iEfGdV5BZOJcJ8g" labelAlignment="LEFT">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_ReusedMappingForFeatures']/@subNodeMappings[name='CD_Operation']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_ReusedMappingForFeatures']/@subNodeMappings[name='CD_Operation']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_HfaPwe4jEfGdV5BZOJcJ8g" name="setRPM()">
+        <target xmi:type="uml:Operation" href="model.uml#_EwbhAO4jEfGdV5BZOJcJ8g"/>
+        <semanticElements xmi:type="uml:Operation" href="model.uml#_EwbhAO4jEfGdV5BZOJcJ8g"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_HfaPwu4jEfGdV5BZOJcJ8g" labelAlignment="LEFT">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_ReusedMappingForFeatures']/@subNodeMappings[name='CD_Operation']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_ReusedMappingForFeatures']/@subNodeMappings[name='CD_Operation']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_fNeAgu4jEfGdV5BZOJcJ8g" name="setRPMlimit()">
+        <target xmi:type="uml:Operation" href="model.uml#_dzf84O4jEfGdV5BZOJcJ8g"/>
+        <semanticElements xmi:type="uml:Operation" href="model.uml#_dzf84O4jEfGdV5BZOJcJ8g"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_fNeAg-4jEfGdV5BZOJcJ8g" labelAlignment="LEFT">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_ReusedMappingForFeatures']/@subNodeMappings[name='CD_Operation']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_ReusedMappingForFeatures']/@subNodeMappings[name='CD_Operation']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_rh2jQ-4jEfGdV5BZOJcJ8g" name="calculateAngle()">
+        <target xmi:type="uml:Operation" href="model.uml#_qgInkO4jEfGdV5BZOJcJ8g"/>
+        <semanticElements xmi:type="uml:Operation" href="model.uml#_qgInkO4jEfGdV5BZOJcJ8g"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_rh2jRO4jEfGdV5BZOJcJ8g" labelAlignment="LEFT">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_ReusedMappingForFeatures']/@subNodeMappings[name='CD_Operation']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_ReusedMappingForFeatures']/@subNodeMappings[name='CD_Operation']"/>
+      </ownedElements>
     </ownedDiagramElements>
-    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_Ek73YOisEfGNfcIvUHsISw" name="Ultrasonic Sensor" tooltipText="NewModel::Ultrasonic Sensor" incomingEdges="_eI350OiuEfGNfcIvUHsISw" width="12" height="10">
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_Ek73YOisEfGNfcIvUHsISw" name="Ultrasonic Sensor" tooltipText="NewModel::Ultrasonic Sensor" outgoingEdges="_4bokAO4hEfGdV5BZOJcJ8g" width="12" height="10">
       <target xmi:type="uml:Class" href="model.uml#_Cf7SsOisEfGNfcIvUHsISw"/>
       <semanticElements xmi:type="uml:Class" href="model.uml#_Cf7SsOisEfGNfcIvUHsISw"/>
       <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
@@ -990,8 +1284,16 @@
         </ownedStyle>
         <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_ReusedMappingForFeatures']/@subNodeMappings[name='CD_Property']"/>
       </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_Whwise4lEfGdV5BZOJcJ8g" name="getUSVoltage()">
+        <target xmi:type="uml:Operation" href="model.uml#_UnnxQO4lEfGdV5BZOJcJ8g"/>
+        <semanticElements xmi:type="uml:Operation" href="model.uml#_UnnxQO4lEfGdV5BZOJcJ8g"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_Whwisu4lEfGdV5BZOJcJ8g" labelAlignment="LEFT">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_ReusedMappingForFeatures']/@subNodeMappings[name='CD_Operation']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_ReusedMappingForFeatures']/@subNodeMappings[name='CD_Operation']"/>
+      </ownedElements>
     </ownedDiagramElements>
-    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_MG3XwOisEfGNfcIvUHsISw" name="Temperature Sensor" tooltipText="NewModel::Temperature Sensor" incomingEdges="_vt8vgOitEfGNfcIvUHsISw" width="12" height="10">
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_MG3XwOisEfGNfcIvUHsISw" name="Temperature Sensor" tooltipText="NewModel::Temperature Sensor" outgoingEdges="_JdEVIOi1EfGNfcIvUHsISw" width="12" height="10">
       <target xmi:type="uml:Class" href="model.uml#_GRECAOisEfGNfcIvUHsISw"/>
       <semanticElements xmi:type="uml:Class" href="model.uml#_GRECAOisEfGNfcIvUHsISw"/>
       <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
@@ -1002,8 +1304,24 @@
         <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_Class']/@style"/>
       </ownedStyle>
       <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_Class']"/>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_0Gf6UO4iEfGdV5BZOJcJ8g" name="Temp_voltage :  [1]">
+        <target xmi:type="uml:Property" href="model.uml#_xObhAO4iEfGdV5BZOJcJ8g"/>
+        <semanticElements xmi:type="uml:Property" href="model.uml#_xObhAO4iEfGdV5BZOJcJ8g"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_0Gf6Ue4iEfGdV5BZOJcJ8g" labelAlignment="LEFT">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_ReusedMappingForFeatures']/@subNodeMappings[name='CD_Property']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_ReusedMappingForFeatures']/@subNodeMappings[name='CD_Property']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_0GhvgO4iEfGdV5BZOJcJ8g" name="getTemperatureVoltage()">
+        <target xmi:type="uml:Operation" href="model.uml#_y8e-QO4iEfGdV5BZOJcJ8g"/>
+        <semanticElements xmi:type="uml:Operation" href="model.uml#_y8e-QO4iEfGdV5BZOJcJ8g"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_0Ghvge4iEfGdV5BZOJcJ8g" labelAlignment="LEFT">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_ReusedMappingForFeatures']/@subNodeMappings[name='CD_Operation']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_ReusedMappingForFeatures']/@subNodeMappings[name='CD_Operation']"/>
+      </ownedElements>
     </ownedDiagramElements>
-    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_PYuxIOisEfGNfcIvUHsISw" name="Touch Sensor" tooltipText="NewModel::Touch Sensor" incomingEdges="_44LqeOitEfGNfcIvUHsISw" width="12" height="10">
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_PYuxIOisEfGNfcIvUHsISw" name="Touch Sensor" tooltipText="NewModel::Touch Sensor" outgoingEdges="_J_4HIOi1EfGNfcIvUHsISw" width="12" height="10">
       <target xmi:type="uml:Class" href="model.uml#_NwEKMOisEfGNfcIvUHsISw"/>
       <semanticElements xmi:type="uml:Class" href="model.uml#_NwEKMOisEfGNfcIvUHsISw"/>
       <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
@@ -1014,8 +1332,24 @@
         <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_Class']/@style"/>
       </ownedStyle>
       <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_Class']"/>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_njJHcO4iEfGdV5BZOJcJ8g" name="knocking :  [1]">
+        <target xmi:type="uml:Property" href="model.uml#_i5ElAO4iEfGdV5BZOJcJ8g"/>
+        <semanticElements xmi:type="uml:Property" href="model.uml#_i5ElAO4iEfGdV5BZOJcJ8g"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_njJHce4iEfGdV5BZOJcJ8g" labelAlignment="LEFT">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_ReusedMappingForFeatures']/@subNodeMappings[name='CD_Property']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_ReusedMappingForFeatures']/@subNodeMappings[name='CD_Property']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_t_tiQe4iEfGdV5BZOJcJ8g" name="is_knocking()">
+        <target xmi:type="uml:Operation" href="model.uml#_sEWo0O4iEfGdV5BZOJcJ8g"/>
+        <semanticElements xmi:type="uml:Operation" href="model.uml#_sEWo0O4iEfGdV5BZOJcJ8g"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_t_tiQu4iEfGdV5BZOJcJ8g" labelAlignment="LEFT">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_ReusedMappingForFeatures']/@subNodeMappings[name='CD_Operation']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_ReusedMappingForFeatures']/@subNodeMappings[name='CD_Operation']"/>
+      </ownedElements>
     </ownedDiagramElements>
-    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_S0WjcOisEfGNfcIvUHsISw" name="Luminosity sensor" tooltipText="NewModel::Luminosity sensor" width="12" height="10">
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_S0WjcOisEfGNfcIvUHsISw" name="Luminosity sensor" tooltipText="NewModel::Luminosity sensor" outgoingEdges="_Bfg_WO4iEfGdV5BZOJcJ8g" incomingEdges="_-KDfYO4hEfGdV5BZOJcJ8g" width="12" height="10">
       <target xmi:type="uml:Class" href="model.uml#_Rd34sOisEfGNfcIvUHsISw"/>
       <semanticElements xmi:type="uml:Class" href="model.uml#_Rd34sOisEfGNfcIvUHsISw"/>
       <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
@@ -1026,8 +1360,24 @@
         <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_Class']/@style"/>
       </ownedStyle>
       <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_Class']"/>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_fUXdQO4kEfGdV5BZOJcJ8g" name="voltage :  [1]">
+        <target xmi:type="uml:Property" href="model.uml#_cgSzIO4kEfGdV5BZOJcJ8g"/>
+        <semanticElements xmi:type="uml:Property" href="model.uml#_cgSzIO4kEfGdV5BZOJcJ8g"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_fUXdQe4kEfGdV5BZOJcJ8g" labelAlignment="LEFT">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_ReusedMappingForFeatures']/@subNodeMappings[name='CD_Property']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_ReusedMappingForFeatures']/@subNodeMappings[name='CD_Property']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_fUXdQu4kEfGdV5BZOJcJ8g" name="getVoltage()">
+        <target xmi:type="uml:Operation" href="model.uml#_eR56sO4kEfGdV5BZOJcJ8g"/>
+        <semanticElements xmi:type="uml:Operation" href="model.uml#_eR56sO4kEfGdV5BZOJcJ8g"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_fUYrYO4kEfGdV5BZOJcJ8g" labelAlignment="LEFT">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_ReusedMappingForFeatures']/@subNodeMappings[name='CD_Operation']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_ReusedMappingForFeatures']/@subNodeMappings[name='CD_Operation']"/>
+      </ownedElements>
     </ownedDiagramElements>
-    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_hFcDcOisEfGNfcIvUHsISw" name="Bouton Frein" tooltipText="NewModel::Bouton Frein" incomingEdges="_ZqRniOiuEfGNfcIvUHsISw" width="12" height="10">
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_hFcDcOisEfGNfcIvUHsISw" name="Bouton Frein" tooltipText="NewModel::Bouton Frein" outgoingEdges="_3t0cAO4hEfGdV5BZOJcJ8g" width="12" height="10">
       <target xmi:type="uml:Class" href="model.uml#_dqN5wOisEfGNfcIvUHsISw"/>
       <semanticElements xmi:type="uml:Class" href="model.uml#_dqN5wOisEfGNfcIvUHsISw"/>
       <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
@@ -1038,8 +1388,24 @@
         <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_Class']/@style"/>
       </ownedStyle>
       <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_Class']"/>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_SrGaMO4lEfGdV5BZOJcJ8g" name="is_pressed :  [1]">
+        <target xmi:type="uml:Property" href="model.uml#_Sqlc0O4lEfGdV5BZOJcJ8g"/>
+        <semanticElements xmi:type="uml:Property" href="model.uml#_Sqlc0O4lEfGdV5BZOJcJ8g"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_SrGaMe4lEfGdV5BZOJcJ8g" labelAlignment="LEFT">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_ReusedMappingForFeatures']/@subNodeMappings[name='CD_Property']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_ReusedMappingForFeatures']/@subNodeMappings[name='CD_Property']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_SrGaMu4lEfGdV5BZOJcJ8g" name="getBtnstate()">
+        <target xmi:type="uml:Operation" href="model.uml#_Sqk1wO4lEfGdV5BZOJcJ8g"/>
+        <semanticElements xmi:type="uml:Operation" href="model.uml#_Sqk1wO4lEfGdV5BZOJcJ8g"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_SrGaM-4lEfGdV5BZOJcJ8g" labelAlignment="LEFT">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_ReusedMappingForFeatures']/@subNodeMappings[name='CD_Operation']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_ReusedMappingForFeatures']/@subNodeMappings[name='CD_Operation']"/>
+      </ownedElements>
     </ownedDiagramElements>
-    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_lZB_kOisEfGNfcIvUHsISw" name="Bouton Direction" tooltipText="NewModel::Bouton Direction" incomingEdges="_YroOFuiuEfGNfcIvUHsISw" width="12" height="10">
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_lZB_kOisEfGNfcIvUHsISw" name="Bouton Direction" tooltipText="NewModel::Bouton Direction" outgoingEdges="_254deO4hEfGdV5BZOJcJ8g" width="12" height="10">
       <target xmi:type="uml:Class" href="model.uml#_jSslMOisEfGNfcIvUHsISw"/>
       <semanticElements xmi:type="uml:Class" href="model.uml#_jSslMOisEfGNfcIvUHsISw"/>
       <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
@@ -1050,8 +1416,24 @@
         <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_Class']/@style"/>
       </ownedStyle>
       <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_Class']"/>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_RwGKgO4lEfGdV5BZOJcJ8g" name="is_pressed :  [1]">
+        <target xmi:type="uml:Property" href="model.uml#_NNBA4O4lEfGdV5BZOJcJ8g"/>
+        <semanticElements xmi:type="uml:Property" href="model.uml#_NNBA4O4lEfGdV5BZOJcJ8g"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_RwGKge4lEfGdV5BZOJcJ8g" labelAlignment="LEFT">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_ReusedMappingForFeatures']/@subNodeMappings[name='CD_Property']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_ReusedMappingForFeatures']/@subNodeMappings[name='CD_Property']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_RwGKgu4lEfGdV5BZOJcJ8g" name="getBtnstate()">
+        <target xmi:type="uml:Operation" href="model.uml#_Qb5XsO4lEfGdV5BZOJcJ8g"/>
+        <semanticElements xmi:type="uml:Operation" href="model.uml#_Qb5XsO4lEfGdV5BZOJcJ8g"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_RwGKg-4lEfGdV5BZOJcJ8g" labelAlignment="LEFT">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_ReusedMappingForFeatures']/@subNodeMappings[name='CD_Operation']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_ReusedMappingForFeatures']/@subNodeMappings[name='CD_Operation']"/>
+      </ownedElements>
     </ownedDiagramElements>
-    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_naYzUOisEfGNfcIvUHsISw" name="Rotary Pedale Accel" tooltipText="NewModel::Rotary Pedale Accel" incomingEdges="_5jM9d-itEfGNfcIvUHsISw" width="12" height="10">
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_naYzUOisEfGNfcIvUHsISw" name="Rotary Pedale Accel" tooltipText="NewModel::Rotary Pedale Accel" outgoingEdges="_KcUyz-i1EfGNfcIvUHsISw" width="12" height="10">
       <target xmi:type="uml:Class" href="model.uml#_mie68OisEfGNfcIvUHsISw"/>
       <semanticElements xmi:type="uml:Class" href="model.uml#_mie68OisEfGNfcIvUHsISw"/>
       <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
@@ -1062,8 +1444,24 @@
         <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_Class']/@style"/>
       </ownedStyle>
       <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_Class']"/>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_l_OYsOizEfGNfcIvUHsISw" name="angle_voltage :  [1]">
+        <target xmi:type="uml:Property" href="model.uml#_k-GS4OizEfGNfcIvUHsISw"/>
+        <semanticElements xmi:type="uml:Property" href="model.uml#_k-GS4OizEfGNfcIvUHsISw"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_l_OYseizEfGNfcIvUHsISw" labelAlignment="LEFT">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_ReusedMappingForFeatures']/@subNodeMappings[name='CD_Property']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_ReusedMappingForFeatures']/@subNodeMappings[name='CD_Property']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_pz4WEeizEfGNfcIvUHsISw" name="getPedalVoltage()">
+        <target xmi:type="uml:Operation" href="model.uml#_nkdRIOizEfGNfcIvUHsISw"/>
+        <semanticElements xmi:type="uml:Operation" href="model.uml#_nkdRIOizEfGNfcIvUHsISw"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_pz4WEuizEfGNfcIvUHsISw" labelAlignment="LEFT">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_ReusedMappingForFeatures']/@subNodeMappings[name='CD_Operation']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_ReusedMappingForFeatures']/@subNodeMappings[name='CD_Operation']"/>
+      </ownedElements>
     </ownedDiagramElements>
-    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_u3lksOisEfGNfcIvUHsISw" name="Led phares" tooltipText="NewModel::Led phares" width="12" height="10">
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_u3lksOisEfGNfcIvUHsISw" name="Led phares" tooltipText="NewModel::Led phares" outgoingEdges="_BBbVKO4iEfGdV5BZOJcJ8g" incomingEdges="_9urK_-4hEfGdV5BZOJcJ8g" width="12" height="10">
       <target xmi:type="uml:Class" href="model.uml#_t4Sq4OisEfGNfcIvUHsISw"/>
       <semanticElements xmi:type="uml:Class" href="model.uml#_t4Sq4OisEfGNfcIvUHsISw"/>
       <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
@@ -1074,8 +1472,16 @@
         <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_Class']/@style"/>
       </ownedStyle>
       <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_Class']"/>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_38dX4O4lEfGdV5BZOJcJ8g" name="voltage :  [1]">
+        <target xmi:type="uml:Property" href="model.uml#_wCRIgO4lEfGdV5BZOJcJ8g"/>
+        <semanticElements xmi:type="uml:Property" href="model.uml#_wCRIgO4lEfGdV5BZOJcJ8g"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_38emAO4lEfGdV5BZOJcJ8g" labelAlignment="LEFT">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_ReusedMappingForFeatures']/@subNodeMappings[name='CD_Property']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_ReusedMappingForFeatures']/@subNodeMappings[name='CD_Property']"/>
+      </ownedElements>
     </ownedDiagramElements>
-    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_woL_oOisEfGNfcIvUHsISw" name="Buzzer" tooltipText="NewModel::Buzzer" incomingEdges="_a7kQWOiuEfGNfcIvUHsISw" width="12" height="10">
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_woL_oOisEfGNfcIvUHsISw" name="Buzzer" tooltipText="NewModel::Buzzer" outgoingEdges="_5q824O4hEfGdV5BZOJcJ8g" width="12" height="10">
       <target xmi:type="uml:Class" href="model.uml#_wPQiQOisEfGNfcIvUHsISw"/>
       <semanticElements xmi:type="uml:Class" href="model.uml#_wPQiQOisEfGNfcIvUHsISw"/>
       <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
@@ -1086,8 +1492,24 @@
         <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_Class']/@style"/>
       </ownedStyle>
       <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_Class']"/>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_CyaNwO4mEfGdV5BZOJcJ8g" name="PWMfreq :  [1]">
+        <target xmi:type="uml:Property" href="model.uml#_6VMw4O4lEfGdV5BZOJcJ8g"/>
+        <semanticElements xmi:type="uml:Property" href="model.uml#_6VMw4O4lEfGdV5BZOJcJ8g"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_CyaNwe4mEfGdV5BZOJcJ8g" labelAlignment="LEFT">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_ReusedMappingForFeatures']/@subNodeMappings[name='CD_Property']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_ReusedMappingForFeatures']/@subNodeMappings[name='CD_Property']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_CyaNwu4mEfGdV5BZOJcJ8g" name="PWMdutycycle :  [1]">
+        <target xmi:type="uml:Property" href="model.uml#_-fJo0O4lEfGdV5BZOJcJ8g"/>
+        <semanticElements xmi:type="uml:Property" href="model.uml#_-fJo0O4lEfGdV5BZOJcJ8g"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_CydREO4mEfGdV5BZOJcJ8g" labelAlignment="LEFT">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_ReusedMappingForFeatures']/@subNodeMappings[name='CD_Property']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_ReusedMappingForFeatures']/@subNodeMappings[name='CD_Property']"/>
+      </ownedElements>
     </ownedDiagramElements>
-    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_zEBI4OisEfGNfcIvUHsISw" name="Afficheur LCD" tooltipText="NewModel::Afficheur LCD" incomingEdges="_crbEiOiuEfGNfcIvUHsISw" width="12" height="10">
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_zEBI4OisEfGNfcIvUHsISw" name="Afficheur LCD" tooltipText="NewModel::Afficheur LCD" outgoingEdges="_6LrlaO4hEfGdV5BZOJcJ8g" width="12" height="10">
       <target xmi:type="uml:Class" href="model.uml#_xrCjwOisEfGNfcIvUHsISw"/>
       <semanticElements xmi:type="uml:Class" href="model.uml#_xrCjwOisEfGNfcIvUHsISw"/>
       <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
@@ -1099,7 +1521,7 @@
       </ownedStyle>
       <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_Class']"/>
     </ownedDiagramElements>
-    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_gWuG0OitEfGNfcIvUHsISw" name="Voiture" tooltipText="NewModel::Voiture" outgoingEdges="_FHb1qOiuEfGNfcIvUHsISw" width="12" height="10">
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_gWuG0OitEfGNfcIvUHsISw" name="Voiture" tooltipText="NewModel::Voiture" outgoingEdges="_YbfOUOiwEfGNfcIvUHsISw _ZPfeOOiwEfGNfcIvUHsISw _gcJSTuiwEfGNfcIvUHsISw" width="12" height="10">
       <target xmi:type="uml:Class" href="model.uml#_f3RxwOitEfGNfcIvUHsISw"/>
       <semanticElements xmi:type="uml:Class" href="model.uml#_f3RxwOitEfGNfcIvUHsISw"/>
       <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
@@ -1111,7 +1533,7 @@
       </ownedStyle>
       <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_Class']"/>
     </ownedDiagramElements>
-    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_lxj-4OitEfGNfcIvUHsISw" name="Moteur" tooltipText="NewModel::Moteur" outgoingEdges="_vt8vgOitEfGNfcIvUHsISw _44LqeOitEfGNfcIvUHsISw _5jM9d-itEfGNfcIvUHsISw" width="12" height="10">
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_lxj-4OitEfGNfcIvUHsISw" name="Moteur" tooltipText="NewModel::Moteur" outgoingEdges="_Ig6a-O4hEfGdV5BZOJcJ8g" incomingEdges="_YbfOUOiwEfGNfcIvUHsISw" width="12" height="10">
       <target xmi:type="uml:Class" href="model.uml#_lYy5kOitEfGNfcIvUHsISw"/>
       <semanticElements xmi:type="uml:Class" href="model.uml#_lYy5kOitEfGNfcIvUHsISw"/>
       <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
@@ -1122,8 +1544,24 @@
         <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_Class']/@style"/>
       </ownedStyle>
       <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_Class']"/>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_Wbq-QO4kEfGdV5BZOJcJ8g" name="RPM :  [1]">
+        <target xmi:type="uml:Property" href="model.uml#_QpRh0O4kEfGdV5BZOJcJ8g"/>
+        <semanticElements xmi:type="uml:Property" href="model.uml#_QpRh0O4kEfGdV5BZOJcJ8g"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_Wbq-Qe4kEfGdV5BZOJcJ8g" labelAlignment="LEFT">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_ReusedMappingForFeatures']/@subNodeMappings[name='CD_Property']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_ReusedMappingForFeatures']/@subNodeMappings[name='CD_Property']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_Wbq-Qu4kEfGdV5BZOJcJ8g" name="Temperature :  [1]">
+        <target xmi:type="uml:Property" href="model.uml#_UHn4AO4kEfGdV5BZOJcJ8g"/>
+        <semanticElements xmi:type="uml:Property" href="model.uml#_UHn4AO4kEfGdV5BZOJcJ8g"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_Wbq-Q-4kEfGdV5BZOJcJ8g" labelAlignment="LEFT">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_ReusedMappingForFeatures']/@subNodeMappings[name='CD_Property']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_ReusedMappingForFeatures']/@subNodeMappings[name='CD_Property']"/>
+      </ownedElements>
     </ownedDiagramElements>
-    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_p5h50OitEfGNfcIvUHsISw" name="Mouvement" tooltipText="NewModel::Mouvement" outgoingEdges="_YroOFuiuEfGNfcIvUHsISw _ZqRniOiuEfGNfcIvUHsISw _a7kQWOiuEfGNfcIvUHsISw _crbEiOiuEfGNfcIvUHsISw _eI350OiuEfGNfcIvUHsISw" width="12" height="10">
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_p5h50OitEfGNfcIvUHsISw" name="Mouvement_ECU" tooltipText="NewModel::Mouvement_ECU" incomingEdges="_ZPfeOOiwEfGNfcIvUHsISw _254deO4hEfGdV5BZOJcJ8g _3t0cAO4hEfGdV5BZOJcJ8g _4bokAO4hEfGdV5BZOJcJ8g _5q824O4hEfGdV5BZOJcJ8g _6LrlaO4hEfGdV5BZOJcJ8g" width="12" height="10">
       <target xmi:type="uml:Class" href="model.uml#_nI6MUOitEfGNfcIvUHsISw"/>
       <semanticElements xmi:type="uml:Class" href="model.uml#_nI6MUOitEfGNfcIvUHsISw"/>
       <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
@@ -1134,112 +1572,264 @@
         <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_Class']/@style"/>
       </ownedStyle>
       <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_Class']"/>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_GR6agO4mEfGdV5BZOJcJ8g" name="setBuzzer()">
+        <target xmi:type="uml:Operation" href="model.uml#_D6yLEO4mEfGdV5BZOJcJ8g"/>
+        <semanticElements xmi:type="uml:Operation" href="model.uml#_D6yLEO4mEfGdV5BZOJcJ8g"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_GR7BkO4mEfGdV5BZOJcJ8g" labelAlignment="LEFT">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_ReusedMappingForFeatures']/@subNodeMappings[name='CD_Operation']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_ReusedMappingForFeatures']/@subNodeMappings[name='CD_Operation']"/>
+      </ownedElements>
     </ownedDiagramElements>
-    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_vt8vgOitEfGNfcIvUHsISw" name="A_moteurs_temperature Sensors" sourceNode="_lxj-4OitEfGNfcIvUHsISw" targetNode="_MG3XwOisEfGNfcIvUHsISw" beginLabel="moteurs[0..1]" endLabel="temperature Sensors[*]">
-      <target xmi:type="uml:Association" href="model.uml#_vt66UOitEfGNfcIvUHsISw"/>
-      <semanticElements xmi:type="uml:Association" href="model.uml#_vt66UOitEfGNfcIvUHsISw"/>
-      <semanticElements xmi:type="uml:Property" href="model.uml#_vt66VOitEfGNfcIvUHsISw"/>
-      <semanticElements xmi:type="uml:Property" href="model.uml#_vt66UeitEfGNfcIvUHsISw"/>
-      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_vt8vheitEfGNfcIvUHsISw" description="_vt8vgeitEfGNfcIvUHsISw" sourceArrow="FillDiamond">
-        <beginLabelStyle xmi:type="diagram:BeginLabelStyle" uid="_vt8vhuitEfGNfcIvUHsISw" showIcon="false"/>
-        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_vt8viOitEfGNfcIvUHsISw" showIcon="false"/>
-        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_vt8vh-itEfGNfcIvUHsISw" showIcon="false"/>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_YbfOUOiwEfGNfcIvUHsISw" name="A_voitures_moteurs" sourceNode="_gWuG0OitEfGNfcIvUHsISw" targetNode="_lxj-4OitEfGNfcIvUHsISw" beginLabel="voitures[0..1]" endLabel="moteurs[*]">
+      <target xmi:type="uml:Association" href="model.uml#_YbUPIOiwEfGNfcIvUHsISw"/>
+      <semanticElements xmi:type="uml:Association" href="model.uml#_YbUPIOiwEfGNfcIvUHsISw"/>
+      <semanticElements xmi:type="uml:Property" href="model.uml#_YbUPJOiwEfGNfcIvUHsISw"/>
+      <semanticElements xmi:type="uml:Property" href="model.uml#_YbUPIeiwEfGNfcIvUHsISw"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_YbfOUeiwEfGNfcIvUHsISw" description="_vt8vgeitEfGNfcIvUHsISw" sourceArrow="FillDiamond">
+        <beginLabelStyle xmi:type="diagram:BeginLabelStyle" uid="_YbfOUuiwEfGNfcIvUHsISw" showIcon="false"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_YbfOVOiwEfGNfcIvUHsISw" showIcon="false"/>
+        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_YbfOU-iwEfGNfcIvUHsISw" showIcon="false"/>
       </ownedStyle>
       <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@edgeMappings[name='CD_Association']"/>
     </ownedDiagramElements>
-    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_44LqeOitEfGNfcIvUHsISw" name="A_moteurs_touch Sensors" sourceNode="_lxj-4OitEfGNfcIvUHsISw" targetNode="_PYuxIOisEfGNfcIvUHsISw" beginLabel="moteurs[0..1]" endLabel="touch Sensors[*]">
-      <target xmi:type="uml:Association" href="model.uml#_44InIOitEfGNfcIvUHsISw"/>
-      <semanticElements xmi:type="uml:Association" href="model.uml#_44InIOitEfGNfcIvUHsISw"/>
-      <semanticElements xmi:type="uml:Property" href="model.uml#_44InJOitEfGNfcIvUHsISw"/>
-      <semanticElements xmi:type="uml:Property" href="model.uml#_44InIeitEfGNfcIvUHsISw"/>
-      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_44LqeeitEfGNfcIvUHsISw" description="_vt8vgeitEfGNfcIvUHsISw" sourceArrow="FillDiamond">
-        <beginLabelStyle xmi:type="diagram:BeginLabelStyle" uid="_44LqeuitEfGNfcIvUHsISw" showIcon="false"/>
-        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_44LqfOitEfGNfcIvUHsISw" showIcon="false"/>
-        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_44Lqe-itEfGNfcIvUHsISw" showIcon="false"/>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_ZPfeOOiwEfGNfcIvUHsISw" name="A_voitures_mouvements" sourceNode="_gWuG0OitEfGNfcIvUHsISw" targetNode="_p5h50OitEfGNfcIvUHsISw" beginLabel="voitures[0..1]" endLabel="mouvements[*]">
+      <target xmi:type="uml:Association" href="model.uml#_ZPbzsOiwEfGNfcIvUHsISw"/>
+      <semanticElements xmi:type="uml:Association" href="model.uml#_ZPbzsOiwEfGNfcIvUHsISw"/>
+      <semanticElements xmi:type="uml:Property" href="model.uml#_ZPbztOiwEfGNfcIvUHsISw"/>
+      <semanticElements xmi:type="uml:Property" href="model.uml#_ZPbzseiwEfGNfcIvUHsISw"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_ZPfeOeiwEfGNfcIvUHsISw" description="_vt8vgeitEfGNfcIvUHsISw" sourceArrow="FillDiamond">
+        <beginLabelStyle xmi:type="diagram:BeginLabelStyle" uid="_ZPfeOuiwEfGNfcIvUHsISw" showIcon="false"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_ZPfePOiwEfGNfcIvUHsISw" showIcon="false"/>
+        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_ZPfeO-iwEfGNfcIvUHsISw" showIcon="false"/>
       </ownedStyle>
       <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@edgeMappings[name='CD_Association']"/>
     </ownedDiagramElements>
-    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_5jM9d-itEfGNfcIvUHsISw" name="A_moteurs_rotary Pedale Accels" sourceNode="_lxj-4OitEfGNfcIvUHsISw" targetNode="_naYzUOisEfGNfcIvUHsISw" beginLabel="moteurs[0..1]" endLabel="rotary Pedale Accels[*]">
-      <target xmi:type="uml:Association" href="model.uml#_5jM9YOitEfGNfcIvUHsISw"/>
-      <semanticElements xmi:type="uml:Association" href="model.uml#_5jM9YOitEfGNfcIvUHsISw"/>
-      <semanticElements xmi:type="uml:Property" href="model.uml#_5jM9ZOitEfGNfcIvUHsISw"/>
-      <semanticElements xmi:type="uml:Property" href="model.uml#_5jM9YeitEfGNfcIvUHsISw"/>
-      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_5jM9eOitEfGNfcIvUHsISw" description="_vt8vgeitEfGNfcIvUHsISw" sourceArrow="FillDiamond">
-        <beginLabelStyle xmi:type="diagram:BeginLabelStyle" uid="_5jM9eeitEfGNfcIvUHsISw" showIcon="false"/>
-        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_5jM9e-itEfGNfcIvUHsISw" showIcon="false"/>
-        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_5jM9euitEfGNfcIvUHsISw" showIcon="false"/>
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_a9ssUOiwEfGNfcIvUHsISw" name="Phares" tooltipText="NewModel::Phares" outgoingEdges="_9urK_-4hEfGdV5BZOJcJ8g _-KDfYO4hEfGdV5BZOJcJ8g _JSbiGO4iEfGdV5BZOJcJ8g" incomingEdges="_gcJSTuiwEfGNfcIvUHsISw" width="12" height="10">
+      <target xmi:type="uml:Class" href="model.uml#_ab18cOiwEfGNfcIvUHsISw"/>
+      <semanticElements xmi:type="uml:Class" href="model.uml#_ab18cOiwEfGNfcIvUHsISw"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_a9ssUeiwEfGNfcIvUHsISw" labelSize="9" borderSize="1" borderSizeComputationExpression="1" borderColor="39,76,114" backgroundStyle="Liquid" foregroundColor="232,239,247">
+        <labelFormat>bold</labelFormat>
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_Class']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_Class']"/>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_rMuyYO4kEfGdV5BZOJcJ8g" name="is_on :  [1]">
+        <target xmi:type="uml:Property" href="model.uml#_opvRMO4kEfGdV5BZOJcJ8g"/>
+        <semanticElements xmi:type="uml:Property" href="model.uml#_opvRMO4kEfGdV5BZOJcJ8g"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_rMuyYe4kEfGdV5BZOJcJ8g" labelAlignment="LEFT">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_ReusedMappingForFeatures']/@subNodeMappings[name='CD_Property']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_ReusedMappingForFeatures']/@subNodeMappings[name='CD_Property']"/>
+      </ownedElements>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_gcJSTuiwEfGNfcIvUHsISw" name="A_voitures_pharess" sourceNode="_gWuG0OitEfGNfcIvUHsISw" targetNode="_a9ssUOiwEfGNfcIvUHsISw" beginLabel="voitures[0..1]" endLabel="pharess[*]">
+      <target xmi:type="uml:Association" href="model.uml#_gcAvIOiwEfGNfcIvUHsISw"/>
+      <semanticElements xmi:type="uml:Association" href="model.uml#_gcAvIOiwEfGNfcIvUHsISw"/>
+      <semanticElements xmi:type="uml:Property" href="model.uml#_gcAvJOiwEfGNfcIvUHsISw"/>
+      <semanticElements xmi:type="uml:Property" href="model.uml#_gcAvIeiwEfGNfcIvUHsISw"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_gcJST-iwEfGNfcIvUHsISw" description="_vt8vgeitEfGNfcIvUHsISw" sourceArrow="FillDiamond">
+        <beginLabelStyle xmi:type="diagram:BeginLabelStyle" uid="_gcJSUOiwEfGNfcIvUHsISw" showIcon="false"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_gcJSUuiwEfGNfcIvUHsISw" showIcon="false"/>
+        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_gcJSUeiwEfGNfcIvUHsISw" showIcon="false"/>
       </ownedStyle>
       <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@edgeMappings[name='CD_Association']"/>
     </ownedDiagramElements>
-    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_FHb1qOiuEfGNfcIvUHsISw" name="A_voitures_eCUs" sourceNode="_gWuG0OitEfGNfcIvUHsISw" targetNode="_BoR5AOisEfGNfcIvUHsISw" beginLabel="voitures[0..1]" endLabel="eCUs[*]">
-      <target xmi:type="uml:Association" href="model.uml#_FHWWAOiuEfGNfcIvUHsISw"/>
-      <semanticElements xmi:type="uml:Association" href="model.uml#_FHWWAOiuEfGNfcIvUHsISw"/>
-      <semanticElements xmi:type="uml:Property" href="model.uml#_FHWWBOiuEfGNfcIvUHsISw"/>
-      <semanticElements xmi:type="uml:Property" href="model.uml#_FHWWAeiuEfGNfcIvUHsISw"/>
-      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_FHb1qeiuEfGNfcIvUHsISw" description="_vt8vgeitEfGNfcIvUHsISw" sourceArrow="FillDiamond">
-        <beginLabelStyle xmi:type="diagram:BeginLabelStyle" uid="_FHb1quiuEfGNfcIvUHsISw" showIcon="false"/>
-        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_FHb1rOiuEfGNfcIvUHsISw" showIcon="false"/>
-        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_FHb1q-iuEfGNfcIvUHsISw" showIcon="false"/>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_JdEVIOi1EfGNfcIvUHsISw" name="A_temperature Sensors_eCUs" sourceNode="_MG3XwOisEfGNfcIvUHsISw" targetNode="_BoR5AOisEfGNfcIvUHsISw" beginLabel="temperature Sensors[*]" endLabel="eCUs[*]">
+      <target xmi:type="uml:Association" href="model.uml#_Jc7yAOi1EfGNfcIvUHsISw"/>
+      <semanticElements xmi:type="uml:Association" href="model.uml#_Jc7yAOi1EfGNfcIvUHsISw"/>
+      <semanticElements xmi:type="uml:Property" href="model.uml#_Jc9AIei1EfGNfcIvUHsISw"/>
+      <semanticElements xmi:type="uml:Property" href="model.uml#_Jc7yAei1EfGNfcIvUHsISw"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_JdE79Oi1EfGNfcIvUHsISw" description="_JdE78Oi1EfGNfcIvUHsISw">
+        <beginLabelStyle xmi:type="diagram:BeginLabelStyle" uid="_JdE79ei1EfGNfcIvUHsISw" showIcon="false"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_JdE79-i1EfGNfcIvUHsISw" showIcon="false"/>
+        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_JdE79ui1EfGNfcIvUHsISw" showIcon="false"/>
       </ownedStyle>
       <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@edgeMappings[name='CD_Association']"/>
     </ownedDiagramElements>
-    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_YroOFuiuEfGNfcIvUHsISw" name="A_mouvements_bouton Directions" sourceNode="_p5h50OitEfGNfcIvUHsISw" targetNode="_lZB_kOisEfGNfcIvUHsISw" beginLabel="mouvements[0..1]" endLabel="bouton Directions[*]">
-      <target xmi:type="uml:Association" href="model.uml#_YrlKoOiuEfGNfcIvUHsISw"/>
-      <semanticElements xmi:type="uml:Association" href="model.uml#_YrlKoOiuEfGNfcIvUHsISw"/>
-      <semanticElements xmi:type="uml:Property" href="model.uml#_YroN8-iuEfGNfcIvUHsISw"/>
-      <semanticElements xmi:type="uml:Property" href="model.uml#_YroN8OiuEfGNfcIvUHsISw"/>
-      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_YroOF-iuEfGNfcIvUHsISw" description="_vt8vgeitEfGNfcIvUHsISw" sourceArrow="FillDiamond">
-        <beginLabelStyle xmi:type="diagram:BeginLabelStyle" uid="_YroOGOiuEfGNfcIvUHsISw" showIcon="false"/>
-        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_YroOGuiuEfGNfcIvUHsISw" showIcon="false"/>
-        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_YroOGeiuEfGNfcIvUHsISw" showIcon="false"/>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_J_4HIOi1EfGNfcIvUHsISw" name="A_touch Sensors_eCUs" sourceNode="_PYuxIOisEfGNfcIvUHsISw" targetNode="_BoR5AOisEfGNfcIvUHsISw" beginLabel="touch Sensors[*]" endLabel="eCUs[*]">
+      <target xmi:type="uml:Association" href="model.uml#_J_wLMOi1EfGNfcIvUHsISw"/>
+      <semanticElements xmi:type="uml:Association" href="model.uml#_J_wLMOi1EfGNfcIvUHsISw"/>
+      <semanticElements xmi:type="uml:Property" href="model.uml#_J_zOg-i1EfGNfcIvUHsISw"/>
+      <semanticElements xmi:type="uml:Property" href="model.uml#_J_zOgOi1EfGNfcIvUHsISw"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_J_4HIei1EfGNfcIvUHsISw" description="_JdE78Oi1EfGNfcIvUHsISw">
+        <beginLabelStyle xmi:type="diagram:BeginLabelStyle" uid="_J_4HIui1EfGNfcIvUHsISw" showIcon="false"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_J_4HJOi1EfGNfcIvUHsISw" showIcon="false"/>
+        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_J_4HI-i1EfGNfcIvUHsISw" showIcon="false"/>
       </ownedStyle>
       <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@edgeMappings[name='CD_Association']"/>
     </ownedDiagramElements>
-    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_ZqRniOiuEfGNfcIvUHsISw" name="A_mouvements_bouton Freins" sourceNode="_p5h50OitEfGNfcIvUHsISw" targetNode="_hFcDcOisEfGNfcIvUHsISw" beginLabel="mouvements[0..1]" endLabel="bouton Freins[*]">
-      <target xmi:type="uml:Association" href="model.uml#_ZqGoYOiuEfGNfcIvUHsISw"/>
-      <semanticElements xmi:type="uml:Association" href="model.uml#_ZqGoYOiuEfGNfcIvUHsISw"/>
-      <semanticElements xmi:type="uml:Property" href="model.uml#_ZqN9IuiuEfGNfcIvUHsISw"/>
-      <semanticElements xmi:type="uml:Property" href="model.uml#_ZqGoYeiuEfGNfcIvUHsISw"/>
-      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_ZqRnieiuEfGNfcIvUHsISw" description="_vt8vgeitEfGNfcIvUHsISw" sourceArrow="FillDiamond">
-        <beginLabelStyle xmi:type="diagram:BeginLabelStyle" uid="_ZqRniuiuEfGNfcIvUHsISw" showIcon="false"/>
-        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_ZqRnjOiuEfGNfcIvUHsISw" showIcon="false"/>
-        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_ZqRni-iuEfGNfcIvUHsISw" showIcon="false"/>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_KcUyz-i1EfGNfcIvUHsISw" name="A_rotary Pedale Accels_eCUs" sourceNode="_naYzUOisEfGNfcIvUHsISw" targetNode="_BoR5AOisEfGNfcIvUHsISw" beginLabel="rotary Pedale Accels[*]" endLabel="eCUs[*]">
+      <target xmi:type="uml:Association" href="model.uml#_KcQhAOi1EfGNfcIvUHsISw"/>
+      <semanticElements xmi:type="uml:Association" href="model.uml#_KcQhAOi1EfGNfcIvUHsISw"/>
+      <semanticElements xmi:type="uml:Property" href="model.uml#_KcQhBOi1EfGNfcIvUHsISw"/>
+      <semanticElements xmi:type="uml:Property" href="model.uml#_KcQhAei1EfGNfcIvUHsISw"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_KcWAkOi1EfGNfcIvUHsISw" description="_JdE78Oi1EfGNfcIvUHsISw">
+        <beginLabelStyle xmi:type="diagram:BeginLabelStyle" uid="_KcWAkei1EfGNfcIvUHsISw" showIcon="false"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_KcWAk-i1EfGNfcIvUHsISw" showIcon="false"/>
+        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_KcWAkui1EfGNfcIvUHsISw" showIcon="false"/>
       </ownedStyle>
       <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@edgeMappings[name='CD_Association']"/>
     </ownedDiagramElements>
-    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_a7kQWOiuEfGNfcIvUHsISw" name="A_mouvements_buzzers" sourceNode="_p5h50OitEfGNfcIvUHsISw" targetNode="_woL_oOisEfGNfcIvUHsISw" beginLabel="mouvements[0..1]" endLabel="buzzers[*]">
-      <target xmi:type="uml:Association" href="model.uml#_a7Z4MOiuEfGNfcIvUHsISw"/>
-      <semanticElements xmi:type="uml:Association" href="model.uml#_a7Z4MOiuEfGNfcIvUHsISw"/>
-      <semanticElements xmi:type="uml:Property" href="model.uml#_a7Z4NOiuEfGNfcIvUHsISw"/>
-      <semanticElements xmi:type="uml:Property" href="model.uml#_a7Z4MeiuEfGNfcIvUHsISw"/>
-      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_a7kQWeiuEfGNfcIvUHsISw" description="_vt8vgeitEfGNfcIvUHsISw" sourceArrow="FillDiamond">
-        <beginLabelStyle xmi:type="diagram:BeginLabelStyle" uid="_a7kQWuiuEfGNfcIvUHsISw" showIcon="false"/>
-        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_a7kQXOiuEfGNfcIvUHsISw" showIcon="false"/>
-        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_a7kQW-iuEfGNfcIvUHsISw" showIcon="false"/>
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_p2QpwOi1EfGNfcIvUHsISw" name="Eclairage ECU" tooltipText="NewModel::Eclairage ECU" incomingEdges="_BBbVKO4iEfGdV5BZOJcJ8g _Bfg_WO4iEfGdV5BZOJcJ8g _JSbiGO4iEfGdV5BZOJcJ8g" width="12" height="10">
+      <target xmi:type="uml:Class" href="model.uml#_pNTMUOi1EfGNfcIvUHsISw"/>
+      <semanticElements xmi:type="uml:Class" href="model.uml#_pNTMUOi1EfGNfcIvUHsISw"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_p2Qpwei1EfGNfcIvUHsISw" labelSize="9" borderSize="1" borderSizeComputationExpression="1" borderColor="39,76,114" backgroundStyle="Liquid" foregroundColor="232,239,247">
+        <labelFormat>bold</labelFormat>
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_Class']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_Class']"/>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_kbrVUO4kEfGdV5BZOJcJ8g" name="calculateLuminosity()">
+        <target xmi:type="uml:Operation" href="model.uml#_gi_MgO4kEfGdV5BZOJcJ8g"/>
+        <semanticElements xmi:type="uml:Operation" href="model.uml#_gi_MgO4kEfGdV5BZOJcJ8g"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_kbrVUe4kEfGdV5BZOJcJ8g" labelAlignment="LEFT">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_ReusedMappingForFeatures']/@subNodeMappings[name='CD_Operation']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_ReusedMappingForFeatures']/@subNodeMappings[name='CD_Operation']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_kbrVUu4kEfGdV5BZOJcJ8g" name="setLEDlevel()">
+        <target xmi:type="uml:Operation" href="model.uml#_h8NCMO4kEfGdV5BZOJcJ8g"/>
+        <semanticElements xmi:type="uml:Operation" href="model.uml#_h8NCMO4kEfGdV5BZOJcJ8g"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_kbrVU-4kEfGdV5BZOJcJ8g" labelAlignment="LEFT">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_ReusedMappingForFeatures']/@subNodeMappings[name='CD_Operation']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@containerMappings[name='CD_ReusedMappingForFeatures']/@subNodeMappings[name='CD_Operation']"/>
+      </ownedElements>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_Ig6a-O4hEfGdV5BZOJcJ8g" name="A_moteurs_moteur ECUs" sourceNode="_lxj-4OitEfGNfcIvUHsISw" targetNode="_BoR5AOisEfGNfcIvUHsISw" beginLabel="moteurs[0..1]" endLabel="moteur ECUs[*]">
+      <target xmi:type="uml:Association" href="model.uml#_IgMCMO4hEfGdV5BZOJcJ8g"/>
+      <semanticElements xmi:type="uml:Association" href="model.uml#_IgMCMO4hEfGdV5BZOJcJ8g"/>
+      <semanticElements xmi:type="uml:Property" href="model.uml#_IgN3Y-4hEfGdV5BZOJcJ8g"/>
+      <semanticElements xmi:type="uml:Property" href="model.uml#_IgN3YO4hEfGdV5BZOJcJ8g"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_Ig7CAO4hEfGdV5BZOJcJ8g" description="_vt8vgeitEfGNfcIvUHsISw" sourceArrow="FillDiamond">
+        <beginLabelStyle xmi:type="diagram:BeginLabelStyle" uid="_Ig7CAe4hEfGdV5BZOJcJ8g" showIcon="false"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_Ig7CA-4hEfGdV5BZOJcJ8g" showIcon="false"/>
+        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_Ig7CAu4hEfGdV5BZOJcJ8g" showIcon="false"/>
       </ownedStyle>
       <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@edgeMappings[name='CD_Association']"/>
     </ownedDiagramElements>
-    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_crbEiOiuEfGNfcIvUHsISw" name="A_mouvements_afficheur LCDs" sourceNode="_p5h50OitEfGNfcIvUHsISw" targetNode="_zEBI4OisEfGNfcIvUHsISw" beginLabel="mouvements[0..1]" endLabel="afficheur LCDs[*]">
-      <target xmi:type="uml:Association" href="model.uml#_crYBAOiuEfGNfcIvUHsISw"/>
-      <semanticElements xmi:type="uml:Association" href="model.uml#_crYBAOiuEfGNfcIvUHsISw"/>
-      <semanticElements xmi:type="uml:Property" href="model.uml#_crYBBOiuEfGNfcIvUHsISw"/>
-      <semanticElements xmi:type="uml:Property" href="model.uml#_crYBAeiuEfGNfcIvUHsISw"/>
-      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_crbEieiuEfGNfcIvUHsISw" description="_vt8vgeitEfGNfcIvUHsISw" sourceArrow="FillDiamond">
-        <beginLabelStyle xmi:type="diagram:BeginLabelStyle" uid="_crbEiuiuEfGNfcIvUHsISw" showIcon="false"/>
-        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_crbEjOiuEfGNfcIvUHsISw" showIcon="false"/>
-        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_crbEi-iuEfGNfcIvUHsISw" showIcon="false"/>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_254deO4hEfGdV5BZOJcJ8g" name="A_bouton Directions_mouvement_ECUs" sourceNode="_lZB_kOisEfGNfcIvUHsISw" targetNode="_p5h50OitEfGNfcIvUHsISw" beginLabel="bouton Directions[*]" endLabel="mouvement_ECUs[*]">
+      <target xmi:type="uml:Association" href="model.uml#_25sQIO4hEfGdV5BZOJcJ8g"/>
+      <semanticElements xmi:type="uml:Association" href="model.uml#_25sQIO4hEfGdV5BZOJcJ8g"/>
+      <semanticElements xmi:type="uml:Property" href="model.uml#_25sQJO4hEfGdV5BZOJcJ8g"/>
+      <semanticElements xmi:type="uml:Property" href="model.uml#_25sQIe4hEfGdV5BZOJcJ8g"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_254dee4hEfGdV5BZOJcJ8g" description="_JdE78Oi1EfGNfcIvUHsISw">
+        <beginLabelStyle xmi:type="diagram:BeginLabelStyle" uid="_254deu4hEfGdV5BZOJcJ8g" showIcon="false"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_254dfO4hEfGdV5BZOJcJ8g" showIcon="false"/>
+        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_254de-4hEfGdV5BZOJcJ8g" showIcon="false"/>
       </ownedStyle>
       <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@edgeMappings[name='CD_Association']"/>
     </ownedDiagramElements>
-    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_eI350OiuEfGNfcIvUHsISw" name="A_mouvements_ultrasonic Sensors" sourceNode="_p5h50OitEfGNfcIvUHsISw" targetNode="_Ek73YOisEfGNfcIvUHsISw" beginLabel="mouvements[0..1]" endLabel="ultrasonic Sensors[*]">
-      <target xmi:type="uml:Association" href="model.uml#_eIvW4OiuEfGNfcIvUHsISw"/>
-      <semanticElements xmi:type="uml:Association" href="model.uml#_eIvW4OiuEfGNfcIvUHsISw"/>
-      <semanticElements xmi:type="uml:Property" href="model.uml#_eIvW5OiuEfGNfcIvUHsISw"/>
-      <semanticElements xmi:type="uml:Property" href="model.uml#_eIvW4eiuEfGNfcIvUHsISw"/>
-      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_eI350eiuEfGNfcIvUHsISw" description="_vt8vgeitEfGNfcIvUHsISw" sourceArrow="FillDiamond">
-        <beginLabelStyle xmi:type="diagram:BeginLabelStyle" uid="_eI350uiuEfGNfcIvUHsISw" showIcon="false"/>
-        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_eI351OiuEfGNfcIvUHsISw" showIcon="false"/>
-        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_eI350-iuEfGNfcIvUHsISw" showIcon="false"/>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_3t0cAO4hEfGdV5BZOJcJ8g" name="A_bouton Freins_mouvement_ECUs" sourceNode="_hFcDcOisEfGNfcIvUHsISw" targetNode="_p5h50OitEfGNfcIvUHsISw" beginLabel="bouton Freins[*]" endLabel="mouvement_ECUs[*]">
+      <target xmi:type="uml:Association" href="model.uml#_3ttuEO4hEfGdV5BZOJcJ8g"/>
+      <semanticElements xmi:type="uml:Association" href="model.uml#_3ttuEO4hEfGdV5BZOJcJ8g"/>
+      <semanticElements xmi:type="uml:Property" href="model.uml#_3ttuFO4hEfGdV5BZOJcJ8g"/>
+      <semanticElements xmi:type="uml:Property" href="model.uml#_3ttuEe4hEfGdV5BZOJcJ8g"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_3t8XkO4hEfGdV5BZOJcJ8g" description="_JdE78Oi1EfGNfcIvUHsISw">
+        <beginLabelStyle xmi:type="diagram:BeginLabelStyle" uid="_3t8Xke4hEfGdV5BZOJcJ8g" showIcon="false"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_3t8Xk-4hEfGdV5BZOJcJ8g" showIcon="false"/>
+        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_3t8Xku4hEfGdV5BZOJcJ8g" showIcon="false"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@edgeMappings[name='CD_Association']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_4bokAO4hEfGdV5BZOJcJ8g" name="A_ultrasonic Sensors_mouvement_ECUs" sourceNode="_Ek73YOisEfGNfcIvUHsISw" targetNode="_p5h50OitEfGNfcIvUHsISw" beginLabel="ultrasonic Sensors[*]" endLabel="mouvement_ECUs[*]">
+      <target xmi:type="uml:Association" href="model.uml#_4bZ6gO4hEfGdV5BZOJcJ8g"/>
+      <semanticElements xmi:type="uml:Association" href="model.uml#_4bZ6gO4hEfGdV5BZOJcJ8g"/>
+      <semanticElements xmi:type="uml:Property" href="model.uml#_4bbvsO4hEfGdV5BZOJcJ8g"/>
+      <semanticElements xmi:type="uml:Property" href="model.uml#_4bZ6ge4hEfGdV5BZOJcJ8g"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_4bokAe4hEfGdV5BZOJcJ8g" description="_JdE78Oi1EfGNfcIvUHsISw">
+        <beginLabelStyle xmi:type="diagram:BeginLabelStyle" uid="_4bokAu4hEfGdV5BZOJcJ8g" showIcon="false"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_4bokBO4hEfGdV5BZOJcJ8g" showIcon="false"/>
+        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_4bokA-4hEfGdV5BZOJcJ8g" showIcon="false"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@edgeMappings[name='CD_Association']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_5q824O4hEfGdV5BZOJcJ8g" name="A_buzzers_mouvement_ECUs" sourceNode="_woL_oOisEfGNfcIvUHsISw" targetNode="_p5h50OitEfGNfcIvUHsISw" beginLabel="buzzers[*]" endLabel="mouvement_ECUs[*]">
+      <target xmi:type="uml:Association" href="model.uml#_5qwCgO4hEfGdV5BZOJcJ8g"/>
+      <semanticElements xmi:type="uml:Association" href="model.uml#_5qwCgO4hEfGdV5BZOJcJ8g"/>
+      <semanticElements xmi:type="uml:Property" href="model.uml#_5qxQoO4hEfGdV5BZOJcJ8g"/>
+      <semanticElements xmi:type="uml:Property" href="model.uml#_5qwCge4hEfGdV5BZOJcJ8g"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_5q-E8O4hEfGdV5BZOJcJ8g" description="_JdE78Oi1EfGNfcIvUHsISw">
+        <beginLabelStyle xmi:type="diagram:BeginLabelStyle" uid="_5q-E8e4hEfGdV5BZOJcJ8g" showIcon="false"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_5q-E8-4hEfGdV5BZOJcJ8g" showIcon="false"/>
+        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_5q-E8u4hEfGdV5BZOJcJ8g" showIcon="false"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@edgeMappings[name='CD_Association']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_6LrlaO4hEfGdV5BZOJcJ8g" name="A_afficheur LCDs_mouvement_ECUs" sourceNode="_zEBI4OisEfGNfcIvUHsISw" targetNode="_p5h50OitEfGNfcIvUHsISw" beginLabel="afficheur LCDs[*]" endLabel="mouvement_ECUs[*]">
+      <target xmi:type="uml:Association" href="model.uml#_6LZ4gO4hEfGdV5BZOJcJ8g"/>
+      <semanticElements xmi:type="uml:Association" href="model.uml#_6LZ4gO4hEfGdV5BZOJcJ8g"/>
+      <semanticElements xmi:type="uml:Property" href="model.uml#_6LZ4hO4hEfGdV5BZOJcJ8g"/>
+      <semanticElements xmi:type="uml:Property" href="model.uml#_6LZ4ge4hEfGdV5BZOJcJ8g"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_6LszcO4hEfGdV5BZOJcJ8g" description="_JdE78Oi1EfGNfcIvUHsISw">
+        <beginLabelStyle xmi:type="diagram:BeginLabelStyle" uid="_6Lszce4hEfGdV5BZOJcJ8g" showIcon="false"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_6Lszc-4hEfGdV5BZOJcJ8g" showIcon="false"/>
+        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_6Lszcu4hEfGdV5BZOJcJ8g" showIcon="false"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@edgeMappings[name='CD_Association']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_9urK_-4hEfGdV5BZOJcJ8g" name="A_pharess_led pharess" sourceNode="_a9ssUOiwEfGNfcIvUHsISw" targetNode="_u3lksOisEfGNfcIvUHsISw" beginLabel="pharess[0..1]" endLabel="led pharess[*]">
+      <target xmi:type="uml:Association" href="model.uml#_9uchcO4hEfGdV5BZOJcJ8g"/>
+      <semanticElements xmi:type="uml:Association" href="model.uml#_9uchcO4hEfGdV5BZOJcJ8g"/>
+      <semanticElements xmi:type="uml:Property" href="model.uml#_9ueWoe4hEfGdV5BZOJcJ8g"/>
+      <semanticElements xmi:type="uml:Property" href="model.uml#_9uchce4hEfGdV5BZOJcJ8g"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_9urLAO4hEfGdV5BZOJcJ8g" description="_vt8vgeitEfGNfcIvUHsISw" sourceArrow="FillDiamond">
+        <beginLabelStyle xmi:type="diagram:BeginLabelStyle" uid="_9urLAe4hEfGdV5BZOJcJ8g" showIcon="false"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_9urLA-4hEfGdV5BZOJcJ8g" showIcon="false"/>
+        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_9urLAu4hEfGdV5BZOJcJ8g" showIcon="false"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@edgeMappings[name='CD_Association']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_-KDfYO4hEfGdV5BZOJcJ8g" name="A_pharess_luminosity sensors" sourceNode="_a9ssUOiwEfGNfcIvUHsISw" targetNode="_S0WjcOisEfGNfcIvUHsISw" beginLabel="pharess[0..1]" endLabel="luminosity sensors[*]">
+      <target xmi:type="uml:Association" href="model.uml#_-J0O0O4hEfGdV5BZOJcJ8g"/>
+      <semanticElements xmi:type="uml:Association" href="model.uml#_-J0O0O4hEfGdV5BZOJcJ8g"/>
+      <semanticElements xmi:type="uml:Property" href="model.uml#_-J014-4hEfGdV5BZOJcJ8g"/>
+      <semanticElements xmi:type="uml:Property" href="model.uml#_-J014O4hEfGdV5BZOJcJ8g"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_-KDfYe4hEfGdV5BZOJcJ8g" description="_vt8vgeitEfGNfcIvUHsISw" sourceArrow="FillDiamond">
+        <beginLabelStyle xmi:type="diagram:BeginLabelStyle" uid="_-KDfYu4hEfGdV5BZOJcJ8g" showIcon="false"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_-KDfZO4hEfGdV5BZOJcJ8g" showIcon="false"/>
+        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_-KDfY-4hEfGdV5BZOJcJ8g" showIcon="false"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@edgeMappings[name='CD_Association']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_BBbVKO4iEfGdV5BZOJcJ8g" name="A_led pharess_eclairage ECUs" sourceNode="_u3lksOisEfGNfcIvUHsISw" targetNode="_p2QpwOi1EfGNfcIvUHsISw" beginLabel="led pharess[*]" endLabel="eclairage ECUs[*]">
+      <target xmi:type="uml:Association" href="model.uml#_BBOg0O4iEfGdV5BZOJcJ8g"/>
+      <semanticElements xmi:type="uml:Association" href="model.uml#_BBOg0O4iEfGdV5BZOJcJ8g"/>
+      <semanticElements xmi:type="uml:Property" href="model.uml#_BBPH4e4iEfGdV5BZOJcJ8g"/>
+      <semanticElements xmi:type="uml:Property" href="model.uml#_BBOg0e4iEfGdV5BZOJcJ8g"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_BBbVKe4iEfGdV5BZOJcJ8g" description="_JdE78Oi1EfGNfcIvUHsISw">
+        <beginLabelStyle xmi:type="diagram:BeginLabelStyle" uid="_BBbVKu4iEfGdV5BZOJcJ8g" showIcon="false"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_BBbVLO4iEfGdV5BZOJcJ8g" showIcon="false"/>
+        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_BBbVK-4iEfGdV5BZOJcJ8g" showIcon="false"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@edgeMappings[name='CD_Association']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_Bfg_WO4iEfGdV5BZOJcJ8g" name="A_luminosity sensors_eclairage ECUs" sourceNode="_S0WjcOisEfGNfcIvUHsISw" targetNode="_p2QpwOi1EfGNfcIvUHsISw" beginLabel="luminosity sensors[*]" endLabel="eclairage ECUs[*]">
+      <target xmi:type="uml:Association" href="model.uml#_BfRHsO4iEfGdV5BZOJcJ8g"/>
+      <semanticElements xmi:type="uml:Association" href="model.uml#_BfRHsO4iEfGdV5BZOJcJ8g"/>
+      <semanticElements xmi:type="uml:Property" href="model.uml#_BfSV0u4iEfGdV5BZOJcJ8g"/>
+      <semanticElements xmi:type="uml:Property" href="model.uml#_BfRHse4iEfGdV5BZOJcJ8g"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_Bfg_We4iEfGdV5BZOJcJ8g" description="_JdE78Oi1EfGNfcIvUHsISw">
+        <beginLabelStyle xmi:type="diagram:BeginLabelStyle" uid="_Bfg_Wu4iEfGdV5BZOJcJ8g" showIcon="false"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_Bfg_XO4iEfGdV5BZOJcJ8g" showIcon="false"/>
+        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_Bfg_W-4iEfGdV5BZOJcJ8g" showIcon="false"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@edgeMappings[name='CD_Association']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_JSbiGO4iEfGdV5BZOJcJ8g" name="A_pharess_eclairage ECUs" sourceNode="_a9ssUOiwEfGNfcIvUHsISw" targetNode="_p2QpwOi1EfGNfcIvUHsISw" beginLabel="pharess[0..1]" endLabel="eclairage ECUs[*]">
+      <target xmi:type="uml:Association" href="model.uml#_JSLqYO4iEfGdV5BZOJcJ8g"/>
+      <semanticElements xmi:type="uml:Association" href="model.uml#_JSLqYO4iEfGdV5BZOJcJ8g"/>
+      <semanticElements xmi:type="uml:Property" href="model.uml#_JSM4gu4iEfGdV5BZOJcJ8g"/>
+      <semanticElements xmi:type="uml:Property" href="model.uml#_JSLqYe4iEfGdV5BZOJcJ8g"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_JScJEO4iEfGdV5BZOJcJ8g" description="_vt8vgeitEfGNfcIvUHsISw" sourceArrow="FillDiamond">
+        <beginLabelStyle xmi:type="diagram:BeginLabelStyle" uid="_JScJEe4iEfGdV5BZOJcJ8g" showIcon="false"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_JScJE-4iEfGdV5BZOJcJ8g" showIcon="false"/>
+        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_JScJEu4iEfGdV5BZOJcJ8g" showIcon="false"/>
       </ownedStyle>
       <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.obeonetwork.dsl.uml2.design/description/uml2.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Class%20Diagram']/@defaultLayer/@edgeMappings[name='CD_Association']"/>
     </ownedDiagramElements>
